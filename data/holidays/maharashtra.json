@@ -1,0 +1,237 @@
+{
+ "slug": "maharashtra",
+ "name": "Maharashtra",
+ "year": 2027,
+ "as_of": "2026-12-23",
+ "authority": "General Administration Department, Government of Maharashtra",
+ "notification": "सार्वसु-११२६/प्र.क्र.१४६/जपुक (२९), Gazette Extraordinary No. 189",
+ "notified_on": "2026-12-21",
+ "source": "https://egazette.labourcodesadvisor.com/state-notifications/maharashtra-notification-regarding-list-of-holidays-for-the-year-2027-in-maharashtra.pdf",
+ "source_host": "copy",
+ "notes": [
+  "The state's Holi holiday is Monday 22 March, a day before the central list's 23 March.",
+  "1 April is a holiday for banks only (annual closing), so it is not counted here."
+ ],
+ "holidays": [
+  {
+   "date": "2027-01-26",
+   "name": "Republic Day",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday",
+   "saka": "Magha 6",
+   "local": "प्रजासत्ताक दिन",
+   "serial": "1"
+  },
+  {
+   "date": "2027-02-19",
+   "name": "Chhatrapati Shivaji Maharaj Jayanti",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "saka": "Magha 30",
+   "local": "छत्रपती शिवाजी महाराज जयंती",
+   "serial": "2"
+  },
+  {
+   "date": "2027-03-06",
+   "name": "Mahashivratri",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Phalguna 15",
+   "local": "महाशिवरात्री",
+   "serial": "3"
+  },
+  {
+   "date": "2027-03-10",
+   "name": "Ramzan Id (Id-ul-Fitr)",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "saka": "Phalguna 19",
+   "local": "रमझान ईद",
+   "serial": "4",
+   "may_shift": true
+  },
+  {
+   "date": "2027-03-22",
+   "name": "Holi (Second Day)",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "saka": "Chaitra 1",
+   "local": "होळी (दुसरा दिवस)",
+   "serial": "5"
+  },
+  {
+   "date": "2027-03-26",
+   "name": "Good Friday",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "saka": "Chaitra 5",
+   "local": "गुड फ्रायडे",
+   "serial": "6"
+  },
+  {
+   "date": "2027-04-07",
+   "name": "Gudi Padwa",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "saka": "Chaitra 17",
+   "local": "गुढीपाडवा",
+   "serial": "7"
+  },
+  {
+   "date": "2027-04-14",
+   "name": "Dr. Babasaheb Ambedkar Jayanti",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "saka": "Chaitra 24",
+   "local": "डॉ. बाबासाहेब आंबेडकर जयंती",
+   "serial": "8"
+  },
+  {
+   "date": "2027-04-15",
+   "name": "Ram Navami",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "saka": "Chaitra 25",
+   "local": "रामनवमी",
+   "serial": "9"
+  },
+  {
+   "date": "2027-04-19",
+   "name": "Mahavir Janma Kalyanak",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "saka": "Chaitra 29",
+   "local": "महावीर जन्म कल्याणक",
+   "serial": "10"
+  },
+  {
+   "date": "2027-05-01",
+   "name": "Maharashtra Day",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Vaisakha 11",
+   "local": "महाराष्ट्र दिन",
+   "serial": "11"
+  },
+  {
+   "date": "2027-05-17",
+   "name": "Bakri Id (Id-ul-Zuha)",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "saka": "Vaisakha 27",
+   "local": "बकरी ईद",
+   "serial": "12",
+   "may_shift": true
+  },
+  {
+   "date": "2027-05-20",
+   "name": "Buddha Purnima",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "saka": "Vaisakha 30",
+   "local": "बुद्ध पौर्णिमा",
+   "serial": "13"
+  },
+  {
+   "date": "2027-06-16",
+   "name": "Moharram",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "saka": "Jyaishtha 26",
+   "local": "मोहरम",
+   "serial": "14",
+   "may_shift": true
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Independence Day",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "saka": "Sravana 24",
+   "local": "स्वातंत्र्य दिन",
+   "serial": "15"
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Parsi New Year (Shahenshahi)",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "saka": "Sravana 24",
+   "local": "पारशी नववर्ष दिन",
+   "serial": "16"
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Id-e-Milad",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "saka": "Sravana 24",
+   "local": "ईद-ए-मिलाद",
+   "serial": "17",
+   "may_shift": true
+  },
+  {
+   "date": "2027-09-04",
+   "name": "Ganesh Chaturthi",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Bhadra 13",
+   "local": "गणेश चतुर्थी",
+   "serial": "18"
+  },
+  {
+   "date": "2027-10-02",
+   "name": "Mahatma Gandhi Jayanti",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Asvina 10",
+   "local": "महात्मा गांधी जयंती",
+   "serial": "19"
+  },
+  {
+   "date": "2027-10-09",
+   "name": "Dasara (Vijayadashami)",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Asvina 17",
+   "local": "दसरा",
+   "serial": "20"
+  },
+  {
+   "date": "2027-10-29",
+   "name": "Diwali Amavasya (Laxmi Pujan)",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "saka": "Kartika 7",
+   "local": "दिवाळी (लक्ष्मीपूजन)",
+   "serial": "21"
+  },
+  {
+   "date": "2027-10-30",
+   "name": "Diwali (Bali Pratipada)",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Kartika 8",
+   "local": "दिवाळी (बलिप्रतिपदा)",
+   "serial": "22"
+  },
+  {
+   "date": "2027-11-14",
+   "name": "Guru Nanak Jayanti",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "saka": "Kartika 23",
+   "local": "गुरुनानक जयंती",
+   "serial": "23"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Christmas",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Pausha 4",
+   "local": "ख्रिसमस",
+   "serial": "24"
+  }
+ ]
+}

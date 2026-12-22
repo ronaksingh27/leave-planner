@@ -1,0 +1,454 @@
+{
+ "slug": "telangana",
+ "name": "Telangana",
+ "year": 2027,
+ "as_of": "2026-12-23",
+ "authority": "General Administration (Spl.E) Department, Government of Telangana",
+ "notification": "G.O.Rt.No. 1743",
+ "notified_on": "2026-11-28",
+ "source": "https://drive.google.com/file/d/1E_KAEUuNddrgv1cUXWfrFIWQQ9HR1YsM/view",
+ "source_host": "copy",
+ "restricted_pick": 5,
+ "notes": [
+  "The order prints the wrong weekday for five general holidays (23 March, 16 June, 26 August, 9 October and 10 October). The dates and Saka dates agree with each other, so we follow the dates."
+ ],
+ "holidays": [
+  {
+   "date": "2027-01-01",
+   "name": "New Year Day",
+   "kind": "restricted",
+   "weekday_printed": "Friday",
+   "saka": "Pausha 11",
+   "serial": "1"
+  },
+  {
+   "date": "2027-01-06",
+   "name": "Shab-e-Meraj",
+   "kind": "restricted",
+   "weekday_printed": "Wednesday",
+   "saka": "Pausha 16",
+   "serial": "2",
+   "may_shift": true
+  },
+  {
+   "date": "2027-01-14",
+   "name": "Bhogi",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "saka": "Pausha 24",
+   "serial": "1"
+  },
+  {
+   "date": "2027-01-15",
+   "name": "Sankranti",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "saka": "Pausha 25",
+   "serial": "2"
+  },
+  {
+   "date": "2027-01-16",
+   "name": "Kanumu",
+   "kind": "restricted",
+   "weekday_printed": "Saturday",
+   "saka": "Pausha 26",
+   "serial": "3"
+  },
+  {
+   "date": "2027-01-24",
+   "name": "Shab-e-Barat",
+   "kind": "restricted",
+   "weekday_printed": "Sunday",
+   "saka": "Magha 4",
+   "serial": "4",
+   "may_shift": true
+  },
+  {
+   "date": "2027-01-26",
+   "name": "Republic Day",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday",
+   "saka": "Magha 6",
+   "serial": "3"
+  },
+  {
+   "date": "2027-02-11",
+   "name": "Sri Panchami",
+   "kind": "restricted",
+   "weekday_printed": "Thursday",
+   "saka": "Magha 22",
+   "serial": "5"
+  },
+  {
+   "date": "2027-02-28",
+   "name": "Shahadat Hzt Ali (R.A.)",
+   "kind": "restricted",
+   "weekday_printed": "Sunday",
+   "saka": "Phalguna 9",
+   "serial": "6",
+   "may_shift": true
+  },
+  {
+   "date": "2027-03-05",
+   "name": "Jumuatul Wada",
+   "kind": "restricted",
+   "weekday_printed": "Friday",
+   "saka": "Phalguna 14",
+   "serial": "7",
+   "may_shift": true
+  },
+  {
+   "date": "2027-03-06",
+   "name": "Maha Shivaratri",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Phalguna 15",
+   "serial": "4"
+  },
+  {
+   "date": "2027-03-07",
+   "name": "Shab-e-Qader",
+   "kind": "restricted",
+   "weekday_printed": "Sunday",
+   "saka": "Phalguna 16",
+   "serial": "8",
+   "may_shift": true
+  },
+  {
+   "date": "2027-03-10",
+   "name": "Eidul Fitr (Ramzan)",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "saka": "Phalguna 19",
+   "serial": "5",
+   "may_shift": true
+  },
+  {
+   "date": "2027-03-11",
+   "name": "Following Day of Ramzan",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "saka": "Phalguna 20",
+   "serial": "6",
+   "may_shift": true
+  },
+  {
+   "date": "2027-03-23",
+   "name": "Holi",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "saka": "Chaitra 2",
+   "serial": "7"
+  },
+  {
+   "date": "2027-03-26",
+   "name": "Good Friday",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "saka": "Chaitra 5",
+   "serial": "8"
+  },
+  {
+   "date": "2027-04-05",
+   "name": "Babu Jagjivan Ram's Birthday",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "saka": "Chaitra 15",
+   "serial": "9"
+  },
+  {
+   "date": "2027-04-07",
+   "name": "Ugadi",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "saka": "Chaitra 17",
+   "local": "ఉగాది",
+   "serial": "10"
+  },
+  {
+   "date": "2027-04-14",
+   "name": "Dr. B.R. Ambedkar's Birthday",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "saka": "Chaitra 24",
+   "serial": "11"
+  },
+  {
+   "date": "2027-04-14",
+   "name": "Tamil New Year's Day",
+   "kind": "restricted",
+   "weekday_printed": "Wednesday",
+   "saka": "Chaitra 24",
+   "serial": "9"
+  },
+  {
+   "date": "2027-04-15",
+   "name": "Sri Rama Navami",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "saka": "Chaitra 25",
+   "serial": "12"
+  },
+  {
+   "date": "2027-04-19",
+   "name": "Mahaveer Jayanthi",
+   "kind": "restricted",
+   "weekday_printed": "Monday",
+   "saka": "Chaitra 29",
+   "serial": "10"
+  },
+  {
+   "date": "2027-05-09",
+   "name": "Basava Jayanthi",
+   "kind": "restricted",
+   "weekday_printed": "Sunday",
+   "saka": "Vaisakha 19",
+   "serial": "11"
+  },
+  {
+   "date": "2027-05-17",
+   "name": "Eidul Azha (Bakrid)",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "saka": "Vaisakha 27",
+   "serial": "13",
+   "may_shift": true
+  },
+  {
+   "date": "2027-05-20",
+   "name": "Buddha Purnima",
+   "kind": "restricted",
+   "weekday_printed": "Thursday",
+   "saka": "Vaisakha 30",
+   "serial": "12"
+  },
+  {
+   "date": "2027-05-25",
+   "name": "Eid-e-Ghadeer",
+   "kind": "restricted",
+   "weekday_printed": "Tuesday",
+   "saka": "Jyaishtha 4",
+   "serial": "13",
+   "may_shift": true
+  },
+  {
+   "date": "2027-06-14",
+   "name": "9th Moharram",
+   "kind": "restricted",
+   "weekday_printed": "Monday",
+   "saka": "Jyaishtha 24",
+   "serial": "14",
+   "may_shift": true
+  },
+  {
+   "date": "2027-06-16",
+   "name": "Shahadat Imam Hussain (10th Moharam)",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday",
+   "saka": "Jyaishtha 26",
+   "serial": "14",
+   "may_shift": true
+  },
+  {
+   "date": "2027-07-05",
+   "name": "Ratha Yathra",
+   "kind": "restricted",
+   "weekday_printed": "Monday",
+   "saka": "Ashadha 14",
+   "serial": "15"
+  },
+  {
+   "date": "2027-07-25",
+   "name": "Arbayeen",
+   "kind": "restricted",
+   "weekday_printed": "Sunday",
+   "saka": "Sravana 3",
+   "serial": "16",
+   "may_shift": true
+  },
+  {
+   "date": "2027-08-02",
+   "name": "Bonalu",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "saka": "Sravana 11",
+   "local": "బోనాలు",
+   "serial": "15"
+  },
+  {
+   "date": "2027-08-13",
+   "name": "Varalakshmi Vratham",
+   "kind": "restricted",
+   "weekday_printed": "Friday",
+   "saka": "Sravana 22",
+   "serial": "17"
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Independence Day",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "saka": "Sravana 24",
+   "serial": "16"
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Eid Miladun Nabi",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "saka": "Sravana 24",
+   "serial": "17",
+   "may_shift": true
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Parsi New Year's Day",
+   "kind": "restricted",
+   "weekday_printed": "Sunday",
+   "saka": "Sravana 24",
+   "serial": "18"
+  },
+  {
+   "date": "2027-08-17",
+   "name": "Sravana Purnima / Rakhi Purnima",
+   "kind": "restricted",
+   "weekday_printed": "Tuesday",
+   "saka": "Sravana 26",
+   "serial": "19"
+  },
+  {
+   "date": "2027-08-26",
+   "name": "Sri Krishna Astami",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "saka": "Bhadra 4",
+   "serial": "18"
+  },
+  {
+   "date": "2027-09-04",
+   "name": "Vinayaka Chavithi",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Bhadra 13",
+   "serial": "19"
+  },
+  {
+   "date": "2027-09-13",
+   "name": "Yaz Dahum Shareef",
+   "kind": "restricted",
+   "weekday_printed": "Monday",
+   "saka": "Bhadra 22",
+   "serial": "20",
+   "may_shift": true
+  },
+  {
+   "date": "2027-10-02",
+   "name": "Mahatma Gandhi Jayanthi",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Asvina 10",
+   "serial": "20"
+  },
+  {
+   "date": "2027-10-07",
+   "name": "Saddula Bathukamma (Durgashtami)",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "saka": "Asvina 15",
+   "local": "బతుకమ్మ",
+   "serial": "21"
+  },
+  {
+   "date": "2027-10-08",
+   "name": "Maharnavami",
+   "kind": "restricted",
+   "weekday_printed": "Friday",
+   "saka": "Asvina 16",
+   "serial": "21"
+  },
+  {
+   "date": "2027-10-09",
+   "name": "Vijaya Dasami / Dussehra",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "saka": "Asvina 17",
+   "local": "దసరా",
+   "serial": "22"
+  },
+  {
+   "date": "2027-10-10",
+   "name": "Following Day of Vijaya Dasami",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "saka": "Asvina 18",
+   "serial": "23"
+  },
+  {
+   "date": "2027-10-15",
+   "name": "Birthday of Hzt. Syed Mohammed Juvanpuri Mahdi Ma'ud (A.S.)",
+   "kind": "restricted",
+   "weekday_printed": "Friday",
+   "saka": "Asvina 23",
+   "serial": "22",
+   "may_shift": true
+  },
+  {
+   "date": "2027-10-28",
+   "name": "Naraka Chaturdhi",
+   "kind": "restricted",
+   "weekday_printed": "Thursday",
+   "saka": "Kartika 6",
+   "serial": "23"
+  },
+  {
+   "date": "2027-10-29",
+   "name": "Deepavali",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "saka": "Kartika 7",
+   "local": "దీపావళి",
+   "serial": "24"
+  },
+  {
+   "date": "2027-11-14",
+   "name": "Kartika Purnima / Guru Nanak's Jayanthi",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "saka": "Kartika 23",
+   "serial": "25"
+  },
+  {
+   "date": "2027-12-12",
+   "name": "Birthday of Hazrath Ali (R.A.)",
+   "kind": "restricted",
+   "weekday_printed": "Sunday",
+   "saka": "Agrahayana 21",
+   "serial": "24",
+   "may_shift": true
+  },
+  {
+   "date": "2027-12-24",
+   "name": "Christmas Eve",
+   "kind": "restricted",
+   "weekday_printed": "Friday",
+   "saka": "Pausha 3",
+   "serial": "25"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Christmas",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Pausha 4",
+   "serial": "26"
+  },
+  {
+   "date": "2027-12-26",
+   "name": "Following Day of Christmas (Boxing Day)",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "saka": "Pausha 5",
+   "serial": "27"
+  }
+ ]
+}

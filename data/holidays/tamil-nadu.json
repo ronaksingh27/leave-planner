@@ -1,0 +1,189 @@
+{
+ "slug": "tamil-nadu",
+ "name": "Tamil Nadu",
+ "year": 2027,
+ "as_of": "2026-12-23",
+ "authority": "Public (Miscellaneous) Department, Government of Tamil Nadu",
+ "notification": "G.O.Ms. No. 613, Gazette Extraordinary No. 437",
+ "notified_on": "2026-10-06",
+ "source": "https://www.stationeryprinting.tn.gov.in/extraordinary/2026/437_Ex_II_1_2026.pdf",
+ "source_host": "official",
+ "notes": [
+  "Deepavali is Thursday 28 October in Tamil Nadu, a day before the central list.",
+  "Muharram is listed on 15 June, a day before most other lists.",
+  "1 April is a holiday for banks only, so it is not counted here."
+ ],
+ "holidays": [
+  {
+   "date": "2027-01-01",
+   "name": "New Year's Day",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "serial": "1",
+   "local": "ஆங்கிலப் புத்தாண்டு"
+  },
+  {
+   "date": "2027-01-15",
+   "name": "Pongal",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "serial": "2",
+   "local": "பொங்கல்"
+  },
+  {
+   "date": "2027-01-16",
+   "name": "Thiruvalluvar Day",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "serial": "3",
+   "local": "திருவள்ளுவர் நாள்"
+  },
+  {
+   "date": "2027-01-17",
+   "name": "Uzhavar Thirunal",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "serial": "4",
+   "local": "உழவர் திருநாள்"
+  },
+  {
+   "date": "2027-01-22",
+   "name": "Thai Poosam",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "serial": "5",
+   "local": "தைப்பூசம்"
+  },
+  {
+   "date": "2027-01-26",
+   "name": "Republic Day",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday",
+   "serial": "6",
+   "local": "குடியரசு நாள்"
+  },
+  {
+   "date": "2027-03-10",
+   "name": "Ramzan (Idu'l Fitr)",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "serial": "7",
+   "may_shift": true
+  },
+  {
+   "date": "2027-03-26",
+   "name": "Good Friday",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "serial": "8"
+  },
+  {
+   "date": "2027-04-07",
+   "name": "Telugu New Year's Day",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "serial": "10"
+  },
+  {
+   "date": "2027-04-14",
+   "name": "Tamil New Year's Day / Dr. B.R. Ambedkar's Birthday",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "serial": "11"
+  },
+  {
+   "date": "2027-04-19",
+   "name": "Mahaveer Jayanthi",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "serial": "12"
+  },
+  {
+   "date": "2027-05-01",
+   "name": "May Day",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "serial": "13"
+  },
+  {
+   "date": "2027-05-17",
+   "name": "Bakrid (Idul Zuha)",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "serial": "14",
+   "may_shift": true
+  },
+  {
+   "date": "2027-06-15",
+   "name": "Muharram (Yaom-E-Shahadath)",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday",
+   "serial": "15",
+   "may_shift": true
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Independence Day",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "serial": "16"
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Milad-un-Nabi (Prophet's Birthday)",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "serial": "17",
+   "may_shift": true
+  },
+  {
+   "date": "2027-08-25",
+   "name": "Krishna Jayanthi",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "serial": "18"
+  },
+  {
+   "date": "2027-09-04",
+   "name": "Vinayakar Chathurthi",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "serial": "19"
+  },
+  {
+   "date": "2027-10-02",
+   "name": "Gandhi Jayanthi",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "serial": "20"
+  },
+  {
+   "date": "2027-10-08",
+   "name": "Ayutha Pooja",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "serial": "21"
+  },
+  {
+   "date": "2027-10-09",
+   "name": "Vijaya Dasami",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "serial": "22"
+  },
+  {
+   "date": "2027-10-28",
+   "name": "Deepavali",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "serial": "23"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Christmas",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "serial": "24"
+  }
+ ]
+}

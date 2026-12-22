@@ -1,0 +1,29 @@
+{
+  "name": "leave-planner",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "ajv": "^8.20.0",
+    "chrome-launcher": "^1.2.3",
+    "esbuild": "^0.28.2",
+    "fast-check": "^5.0.1",
+    "html-validate": "^11.30.0",
+    "ical.js": "^2.2.1",
+    "lighthouse": "^13.9.1",
+    "typescript": "^7.1.2"
+  },
+  "type": "module"
+}

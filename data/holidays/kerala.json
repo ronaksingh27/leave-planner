@@ -1,0 +1,272 @@
+{
+ "slug": "kerala",
+ "name": "Kerala",
+ "year": 2027,
+ "as_of": "2026-12-23",
+ "authority": "General Administration (Co-ordination) Department, Government of Keralam",
+ "notification": "G.O. (P) No. 22/2026/GAD, Gazette Extraordinary No. 2800",
+ "notified_on": "2026-10-01",
+ "source": "https://unitedconsultancy.com/wp-content/uploads/2026/10/KPM-Govt-of-Keralam-Public-Holidays-2027.pdf",
+ "source_host": "copy",
+ "notes": [
+  "The gazette lists seven more festivals separately because they fall on a Sunday or a second Saturday. They are included here and marked.",
+  "The three restricted holidays are open only to named communities, so the planner does not pick them for you.",
+  "The gazette, dated 18 October 2026, was digitally signed; it can be checked at compose.kerala.gov.in."
+ ],
+ "holidays": [
+  {
+   "date": "2027-01-02",
+   "name": "Mannam Jayanthi",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Pausha 12",
+   "serial": "1"
+  },
+  {
+   "date": "2027-01-26",
+   "name": "Republic Day",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday",
+   "saka": "Magha 6",
+   "serial": "2"
+  },
+  {
+   "date": "2027-03-04",
+   "name": "Ayya Vaikunda Swami Jayanthi",
+   "kind": "community",
+   "weekday_printed": "Thursday",
+   "area": "Nadar community"
+  },
+  {
+   "date": "2027-03-06",
+   "name": "Maha Sivarathri",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Phalguna 15",
+   "serial": "3"
+  },
+  {
+   "date": "2027-03-10",
+   "name": "Id-ul-Fitr (Ramzan)",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "saka": "Phalguna 19",
+   "serial": "4",
+   "may_shift": true
+  },
+  {
+   "date": "2027-03-25",
+   "name": "Maundy Thursday",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "saka": "Chaitra 4",
+   "serial": "5"
+  },
+  {
+   "date": "2027-03-26",
+   "name": "Good Friday",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "saka": "Chaitra 5",
+   "serial": "6"
+  },
+  {
+   "date": "2027-03-28",
+   "name": "Easter",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "saka": "Chaitra 7",
+   "on_weekly_off": true
+  },
+  {
+   "date": "2027-04-14",
+   "name": "Dr. B.R. Ambedkar Jayanthi",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "saka": "Chaitra 24",
+   "serial": "7"
+  },
+  {
+   "date": "2027-04-15",
+   "name": "Vishu",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "saka": "Chaitra 25",
+   "local": "വിഷു",
+   "serial": "8"
+  },
+  {
+   "date": "2027-05-01",
+   "name": "May Day",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Vaisakha 11",
+   "serial": "9"
+  },
+  {
+   "date": "2027-05-17",
+   "name": "Id-ul-Ad'ha (Bakrid)",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "saka": "Vaisakha 27",
+   "serial": "10",
+   "may_shift": true
+  },
+  {
+   "date": "2027-06-15",
+   "name": "Muharram",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday",
+   "saka": "Jyaishtha 25",
+   "serial": "11",
+   "may_shift": true
+  },
+  {
+   "date": "2027-08-02",
+   "name": "Karkadaka Vavu",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "saka": "Sravana 11",
+   "serial": "12"
+  },
+  {
+   "date": "2027-08-14",
+   "name": "Milad-i-Sherif (Birthday of Prophet Muhammed)",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Sravana 23",
+   "on_weekly_off": true,
+   "may_shift": true
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Independence Day",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "saka": "Sravana 24",
+   "on_weekly_off": true
+  },
+  {
+   "date": "2027-08-17",
+   "name": "Avani Avittam",
+   "kind": "community",
+   "weekday_printed": "Tuesday",
+   "area": "Brahmin community"
+  },
+  {
+   "date": "2027-08-24",
+   "name": "Sreekrishna Jayanthi",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday",
+   "saka": "Bhadra 2",
+   "serial": "13"
+  },
+  {
+   "date": "2027-08-28",
+   "name": "Ayyan Kali Jayanthi",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Bhadra 6",
+   "serial": "14"
+  },
+  {
+   "date": "2027-09-11",
+   "name": "First Onam",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Bhadra 20",
+   "on_weekly_off": true,
+   "local": "ഓണം"
+  },
+  {
+   "date": "2027-09-12",
+   "name": "Thiruvonam",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "saka": "Bhadra 21",
+   "on_weekly_off": true,
+   "local": "തിരുവോണം"
+  },
+  {
+   "date": "2027-09-13",
+   "name": "Third Onam",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "saka": "Bhadra 22",
+   "local": "ഓണം",
+   "serial": "15"
+  },
+  {
+   "date": "2027-09-14",
+   "name": "Fourth Onam",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday",
+   "saka": "Bhadra 23",
+   "local": "ഓണം",
+   "serial": "16"
+  },
+  {
+   "date": "2027-09-15",
+   "name": "Sree Narayana Guru Jayanthi",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "saka": "Bhadra 24",
+   "serial": "17"
+  },
+  {
+   "date": "2027-09-17",
+   "name": "Vishwakarma Day",
+   "kind": "community",
+   "weekday_printed": "Friday",
+   "area": "Vishwakarma community"
+  },
+  {
+   "date": "2027-09-22",
+   "name": "Sree Narayana Guru Samadhi",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "saka": "Bhadra 31",
+   "serial": "18"
+  },
+  {
+   "date": "2027-10-02",
+   "name": "Gandhi Jayanthi",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Asvina 10",
+   "serial": "19"
+  },
+  {
+   "date": "2027-10-09",
+   "name": "Mahanavami",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Asvina 17",
+   "on_weekly_off": true
+  },
+  {
+   "date": "2027-10-10",
+   "name": "Vijayadasami",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "saka": "Asvina 18",
+   "on_weekly_off": true
+  },
+  {
+   "date": "2027-10-28",
+   "name": "Deepavali",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "saka": "Kartika 6",
+   "serial": "20"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Christmas",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Pausha 4",
+   "serial": "21"
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "slug": "uttar-pradesh",
+ "name": "Uttar Pradesh",
+ "year": 2027,
+ "as_of": "2026-12-23",
+ "authority": "General Administration Section, Government of Uttar Pradesh",
+ "notification": "705/तीन-2026-39(2)/2016",
+ "notified_on": "2026-11-17",
+ "source": "https://stafftak.in/wp-content/uploads/2026/11/List-of-Holidays-in-year-2027.pdf",
+ "source_host": "copy",
+ "notes": [
+  "Both Holika Dahan (22 March) and Holi (23 March) are full holidays.",
+  "Janmashtami is Tuesday 24 August here, a day before the central list.",
+  "Valmiki Jayanti (15 October) is a state holiday but not a bank holiday.",
+  "Uttar Pradesh also lists restricted holidays. We have not transcribed those yet."
+ ],
+ "holidays": [
+  {
+   "date": "2027-01-14",
+   "name": "Makar Sankranti",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "saka": "Pausha 24",
+   "local": "मकर संक्रान्ति",
+   "serial": "1"
+  },
+  {
+   "date": "2027-01-26",
+   "name": "Republic Day",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday",
+   "saka": "Magha 6",
+   "local": "गणतंत्र दिवस",
+   "serial": "2"
+  },
+  {
+   "date": "2027-02-20",
+   "name": "Sant Ravidas Jayanti",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Phalguna 1",
+   "local": "संत रविदास जयंती",
+   "serial": "3"
+  },
+  {
+   "date": "2027-03-06",
+   "name": "Maha Shivratri",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Phalguna 15",
+   "local": "महाशिवरात्रि",
+   "serial": "4"
+  },
+  {
+   "date": "2027-03-10",
+   "name": "Id-ul-Fitr",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "saka": "Phalguna 19",
+   "local": "ईद-उल-फितर",
+   "serial": "5",
+   "may_shift": true
+  },
+  {
+   "date": "2027-03-22",
+   "name": "Holika Dahan",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "saka": "Chaitra 1",
+   "local": "होलिका दहन",
+   "serial": "6"
+  },
+  {
+   "date": "2027-03-23",
+   "name": "Holi",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday",
+   "saka": "Chaitra 2",
+   "local": "होली",
+   "serial": "7"
+  },
+  {
+   "date": "2027-03-26",
+   "name": "Good Friday",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "saka": "Chaitra 5",
+   "local": "गुड फ्राईडे",
+   "serial": "8"
+  },
+  {
+   "date": "2027-04-14",
+   "name": "Dr. Bhimrao Ambedkar's Birthday",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "saka": "Chaitra 24",
+   "local": "डा० भीमराव अम्बेडकर जन्म दिवस",
+   "serial": "9"
+  },
+  {
+   "date": "2027-04-15",
+   "name": "Ram Navami",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "saka": "Chaitra 25",
+   "local": "राम नवमी",
+   "serial": "10"
+  },
+  {
+   "date": "2027-04-19",
+   "name": "Mahavir Jayanti",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "saka": "Chaitra 29",
+   "local": "महावीर जयन्ती",
+   "serial": "11"
+  },
+  {
+   "date": "2027-05-17",
+   "name": "Id-ul-Zuha (Bakrid)",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "saka": "Vaisakha 27",
+   "local": "ईदुज्जुहा (बकरीद)",
+   "serial": "12",
+   "may_shift": true
+  },
+  {
+   "date": "2027-05-20",
+   "name": "Buddha Purnima",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "saka": "Vaisakha 30",
+   "local": "बुद्ध पूर्णिमा",
+   "serial": "13"
+  },
+  {
+   "date": "2027-06-16",
+   "name": "Muharram",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "saka": "Jyaishtha 26",
+   "local": "मोहर्रम",
+   "serial": "14",
+   "may_shift": true
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Independence Day",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "saka": "Sravana 24",
+   "local": "स्वतंत्रता दिवस",
+   "serial": "15"
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Id-e-Milad / Barawafat",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "saka": "Sravana 24",
+   "serial": "15",
+   "local": "ईद-ए-मिलाद",
+   "may_shift": true
+  },
+  {
+   "date": "2027-08-17",
+   "name": "Raksha Bandhan",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday",
+   "saka": "Sravana 26",
+   "local": "रक्षा बन्धन",
+   "serial": "16"
+  },
+  {
+   "date": "2027-08-24",
+   "name": "Janmashtami",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday",
+   "saka": "Bhadra 2",
+   "local": "जन्माष्टमी",
+   "serial": "17"
+  },
+  {
+   "date": "2027-10-02",
+   "name": "Mahatma Gandhi Jayanti",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Asvina 10",
+   "local": "महात्मा गांधी जयन्ती",
+   "serial": "18"
+  },
+  {
+   "date": "2027-10-08",
+   "name": "Dussehra (Mahanavami)",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "saka": "Asvina 16",
+   "local": "दशहरा महानवमी",
+   "serial": "19"
+  },
+  {
+   "date": "2027-10-09",
+   "name": "Vijayadashami",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Asvina 17",
+   "local": "विजयदशमी",
+   "serial": "20"
+  },
+  {
+   "date": "2027-10-15",
+   "name": "Maharshi Valmiki Jayanti",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "saka": "Asvina 23",
+   "not_bank_holiday": true,
+   "local": "महर्षि वाल्मीकि जयंती"
+  },
+  {
+   "date": "2027-10-29",
+   "name": "Deepavali",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "saka": "Kartika 7",
+   "local": "दीपावली",
+   "serial": "21"
+  },
+  {
+   "date": "2027-10-30",
+   "name": "Govardhan Puja",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Kartika 8",
+   "local": "गोवर्द्धन पूजा",
+   "serial": "22"
+  },
+  {
+   "date": "2027-10-31",
+   "name": "Bhaiya Dooj / Chitragupta Jayanti",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "saka": "Kartika 9",
+   "local": "भैयादूज",
+   "serial": "23"
+  },
+  {
+   "date": "2027-11-14",
+   "name": "Guru Nanak Jayanti / Kartik Purnima",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "saka": "Kartika 23",
+   "local": "गुरू नानक जयंती",
+   "serial": "24"
+  },
+  {
+   "date": "2027-12-12",
+   "name": "Hazrat Ali's Birthday",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "saka": "Agrahayana 21",
+   "local": "हजरत अली का जन्म दिवस",
+   "serial": "25",
+   "may_shift": true
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Christmas Day",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Pausha 4",
+   "local": "क्रिसमस-डे",
+   "serial": "26"
+  }
+ ]
+}

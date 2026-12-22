@@ -1,0 +1,375 @@
+{
+ "slug": "west-bengal",
+ "name": "West Bengal",
+ "year": 2027,
+ "as_of": "2026-12-23",
+ "authority": "Finance Department (Audit Branch), Government of West Bengal",
+ "notification": "No. 4418-F(P2)",
+ "notified_on": "2026-12-03",
+ "source": "https://wbpay.in/wp-content/uploads/2026/12/4418-fp2-west-bengal-holiday-list-2027.pdf",
+ "source_host": "copy",
+ "notes": [
+  "This is the State Government office list: List I (public holidays) plus List II (state order). Banks and many private offices follow List I only; List II days are marked.",
+  "The date for Karam Puja is still to be notified.",
+  "The notification prints 'Maha Nabami' for both 8 and 9 October."
+ ],
+ "holidays": [
+  {
+   "date": "2027-01-01",
+   "name": "New Year's Day",
+   "kind": "gazetted",
+   "weekday_printed": "Friday"
+  },
+  {
+   "date": "2027-01-12",
+   "name": "Birthday of Swami Vivekananda",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday"
+  },
+  {
+   "date": "2027-01-15",
+   "name": "Prakash Purab of Guru Gobind Singh Ji",
+   "kind": "community",
+   "weekday_printed": "Friday",
+   "area": "Sikh community"
+  },
+  {
+   "date": "2027-01-23",
+   "name": "Netaji's Birthday",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday"
+  },
+  {
+   "date": "2027-01-24",
+   "name": "Shab-e-Barat",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "on_weekly_off": true,
+   "may_shift": true
+  },
+  {
+   "date": "2027-01-26",
+   "name": "Republic Day",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday"
+  },
+  {
+   "date": "2027-02-11",
+   "name": "Saraswati Puja (Sree Panchami)",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "local": "সরস্বতী পূজা"
+  },
+  {
+   "date": "2027-02-14",
+   "name": "Birthday of Thakur Panchanan Barma",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "on_weekly_off": true
+  },
+  {
+   "date": "2027-02-20",
+   "name": "Birthday of Bir Chilarai",
+   "kind": "regional",
+   "weekday_printed": "Saturday",
+   "area": "North Bengal districts only"
+  },
+  {
+   "date": "2027-02-20",
+   "name": "Birthday of Guru Rabidas",
+   "kind": "community",
+   "weekday_printed": "Saturday",
+   "area": "Followers of Guru Rabidas"
+  },
+  {
+   "date": "2027-03-06",
+   "name": "Shivaratri",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "state_order": true
+  },
+  {
+   "date": "2027-03-10",
+   "name": "Eid-Ul-Fitr",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "may_shift": true
+  },
+  {
+   "date": "2027-03-22",
+   "name": "Doljatra",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "local": "দোলযাত্রা"
+  },
+  {
+   "date": "2027-03-23",
+   "name": "Holi (day after Doljatra)",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday",
+   "state_order": true
+  },
+  {
+   "date": "2027-03-26",
+   "name": "Good Friday",
+   "kind": "gazetted",
+   "weekday_printed": "Friday"
+  },
+  {
+   "date": "2027-03-27",
+   "name": "Easter Saturday",
+   "kind": "community",
+   "weekday_printed": "Saturday",
+   "area": "Christians"
+  },
+  {
+   "date": "2027-04-04",
+   "name": "Birthday of Shri Shri Harichand Thakur",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "on_weekly_off": true
+  },
+  {
+   "date": "2027-04-14",
+   "name": "Birthday of Dr. B. R. Ambedkar",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday"
+  },
+  {
+   "date": "2027-04-15",
+   "name": "Bengali New Year's Day (Nababarsha)",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "local": "নববর্ষ"
+  },
+  {
+   "date": "2027-04-15",
+   "name": "Ram Navami",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday"
+  },
+  {
+   "date": "2027-04-19",
+   "name": "Mahavir Jayanti",
+   "kind": "gazetted",
+   "weekday_printed": "Monday"
+  },
+  {
+   "date": "2027-05-01",
+   "name": "May Day",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday"
+  },
+  {
+   "date": "2027-05-09",
+   "name": "Birthday of Rabindranath Tagore",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "on_weekly_off": true
+  },
+  {
+   "date": "2027-05-17",
+   "name": "Id-Ud-Zoha (Bakrid)",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "may_shift": true
+  },
+  {
+   "date": "2027-05-20",
+   "name": "Buddha Purnima",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday"
+  },
+  {
+   "date": "2027-06-16",
+   "name": "Muharram",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "may_shift": true
+  },
+  {
+   "date": "2027-06-30",
+   "name": "Hul Diwas",
+   "kind": "community",
+   "weekday_printed": "Wednesday",
+   "area": "Adibasi (Santhal) community"
+  },
+  {
+   "date": "2027-07-05",
+   "name": "Rathayatra",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "state_order": true
+  },
+  {
+   "date": "2027-07-06",
+   "name": "Birthday of Dr. Syama Prasad Mookerjee",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday"
+  },
+  {
+   "date": "2027-07-13",
+   "name": "Birthday of Poet Bhanu Bhakt",
+   "kind": "regional",
+   "weekday_printed": "Tuesday",
+   "area": "Darjeeling and Kalimpong districts only"
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Independence Day",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "on_weekly_off": true
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Fateha-Dwaz-Daham",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "on_weekly_off": true,
+   "may_shift": true
+  },
+  {
+   "date": "2027-08-17",
+   "name": "Rakhi Bandhan",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday",
+   "state_order": true
+  },
+  {
+   "date": "2027-08-25",
+   "name": "Janmastami",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday"
+  },
+  {
+   "date": "2027-09-17",
+   "name": "Viswakarma Puja",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "state_order": true
+  },
+  {
+   "date": "2027-09-29",
+   "name": "Mahalaya",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "local": "মহালয়া"
+  },
+  {
+   "date": "2027-10-02",
+   "name": "Birthday of Gandhiji",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday"
+  },
+  {
+   "date": "2027-10-05",
+   "name": "Durga Puja, Maha Shashthi",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday",
+   "state_order": true
+  },
+  {
+   "date": "2027-10-06",
+   "name": "Durga Puja, Maha Saptami",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "local": "মহাসপ্তমী"
+  },
+  {
+   "date": "2027-10-07",
+   "name": "Durga Puja, Maha Astami",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "local": "মহাষ্টমী"
+  },
+  {
+   "date": "2027-10-08",
+   "name": "Durga Puja, Maha Nabami",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "local": "মহানবমী"
+  },
+  {
+   "date": "2027-10-09",
+   "name": "Durga Puja, Maha Nabami (second day)",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday"
+  },
+  {
+   "date": "2027-10-10",
+   "name": "Durga Puja, Dasami",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "on_weekly_off": true,
+   "local": "দশমী"
+  },
+  {
+   "date": "2027-10-11",
+   "name": "Additional Day for Durga Puja",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "state_order": true
+  },
+  {
+   "date": "2027-10-15",
+   "name": "Lakshmi Puja",
+   "kind": "gazetted",
+   "weekday_printed": "Friday"
+  },
+  {
+   "date": "2027-10-28",
+   "name": "Kali Puja",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "local": "কালীপূজা"
+  },
+  {
+   "date": "2027-10-29",
+   "name": "Additional Day for Kali Puja",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "state_order": true
+  },
+  {
+   "date": "2027-10-31",
+   "name": "Bhratridwitiya",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "on_weekly_off": true
+  },
+  {
+   "date": "2027-11-04",
+   "name": "Chhat Puja",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday"
+  },
+  {
+   "date": "2027-11-05",
+   "name": "Additional Day for Chhat Puja",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "state_order": true
+  },
+  {
+   "date": "2027-11-14",
+   "name": "Birthday of Guru Nanak",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "on_weekly_off": true
+  },
+  {
+   "date": "2027-11-15",
+   "name": "Birthday of Birsa Munda",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "state_order": true
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Christmas Day",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday"
+  }
+ ]
+}

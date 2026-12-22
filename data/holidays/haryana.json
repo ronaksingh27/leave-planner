@@ -1,0 +1,316 @@
+{
+ "slug": "haryana",
+ "name": "Haryana",
+ "year": 2027,
+ "as_of": "2026-12-23",
+ "authority": "Human Resources Department, Government of Haryana",
+ "notification": "No. 28/67/2008-1HR-I",
+ "notified_on": "2026-12-16",
+ "source": "https://haryanacalendar.co.in/wp-content/uploads/2026/12/Declaration-of-Holidays.pdf",
+ "source_host": "copy",
+ "restricted_pick": 3,
+ "notes": [
+  "Good Friday, Buddha Purnima and Muharram are restricted holidays in Haryana, not full holidays.",
+  "The notification names ten more occasions that fall on a Saturday or Sunday. They are included here and marked."
+ ],
+ "holidays": [
+  {
+   "date": "2027-01-15",
+   "name": "Shri Guru Gobind Singh's Jayanti",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "serial": "3"
+  },
+  {
+   "date": "2027-01-26",
+   "name": "Republic Day",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday",
+   "serial": "4"
+  },
+  {
+   "date": "2027-02-11",
+   "name": "Basant Panchmi / Sir Chhotu Ram Jayanti",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "serial": "5"
+  },
+  {
+   "date": "2027-02-20",
+   "name": "Guru Ravidas Jayanti",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "on_weekly_off": true
+  },
+  {
+   "date": "2027-03-02",
+   "name": "Maharishi Dayanand Saraswati Jayanti",
+   "kind": "restricted",
+   "weekday_printed": "Tuesday",
+   "serial": "1"
+  },
+  {
+   "date": "2027-03-06",
+   "name": "Maha Shivratri",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "on_weekly_off": true
+  },
+  {
+   "date": "2027-03-10",
+   "name": "Id-ul-Fitr",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "serial": "6",
+   "may_shift": true
+  },
+  {
+   "date": "2027-03-23",
+   "name": "Holi / Shaheedi Diwas",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday",
+   "serial": "7"
+  },
+  {
+   "date": "2027-03-26",
+   "name": "Good Friday",
+   "kind": "restricted",
+   "weekday_printed": "Friday",
+   "serial": "2"
+  },
+  {
+   "date": "2027-04-14",
+   "name": "Dr. B.R. Ambedkar Jayanti / Vaisakhi",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "serial": "8"
+  },
+  {
+   "date": "2027-04-15",
+   "name": "Ram Navmi",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "serial": "9"
+  },
+  {
+   "date": "2027-04-19",
+   "name": "Mahavir Jayanti",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "serial": "10"
+  },
+  {
+   "date": "2027-05-08",
+   "name": "Parshuram Jayanti",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "on_weekly_off": true
+  },
+  {
+   "date": "2027-05-17",
+   "name": "Id-ul-Zuha (Bakrid)",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "serial": "11",
+   "may_shift": true
+  },
+  {
+   "date": "2027-05-20",
+   "name": "Buddha Purnima",
+   "kind": "restricted",
+   "weekday_printed": "Thursday",
+   "serial": "3"
+  },
+  {
+   "date": "2027-05-24",
+   "name": "Maharishi Kashyap Jayanti",
+   "kind": "restricted",
+   "weekday_printed": "Monday",
+   "serial": "4"
+  },
+  {
+   "date": "2027-06-07",
+   "name": "Maharana Pratap Jayanti",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "serial": "12"
+  },
+  {
+   "date": "2027-06-08",
+   "name": "Guru Arjan Dev's Martyrdom Day",
+   "kind": "restricted",
+   "weekday_printed": "Tuesday",
+   "serial": "5"
+  },
+  {
+   "date": "2027-06-16",
+   "name": "Muharram",
+   "kind": "restricted",
+   "weekday_printed": "Wednesday",
+   "serial": "6",
+   "may_shift": true
+  },
+  {
+   "date": "2027-06-18",
+   "name": "Sant Kabir Jayanti",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "serial": "13"
+  },
+  {
+   "date": "2027-07-31",
+   "name": "Shaheed Udham Singh Martyrdom Day",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "on_weekly_off": true
+  },
+  {
+   "date": "2027-08-04",
+   "name": "Hariyali Teej",
+   "kind": "restricted",
+   "weekday_printed": "Wednesday",
+   "serial": "7"
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Independence Day",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "on_weekly_off": true
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Milad-un-Nabi or Id-e-Milad",
+   "kind": "restricted",
+   "weekday_printed": "Sunday",
+   "serial": "8",
+   "may_shift": true
+  },
+  {
+   "date": "2027-08-17",
+   "name": "Raksha Bandhan",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday",
+   "serial": "14"
+  },
+  {
+   "date": "2027-08-25",
+   "name": "Janmashtami",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "serial": "15"
+  },
+  {
+   "date": "2027-09-23",
+   "name": "Shaheedi Divas / Haryana War Heroes' Martyrdom Day",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "serial": "16"
+  },
+  {
+   "date": "2027-09-30",
+   "name": "Maharaja Agrasen Jayanti",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "serial": "17"
+  },
+  {
+   "date": "2027-10-02",
+   "name": "Mahatma Gandhi Jayanti",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "on_weekly_off": true
+  },
+  {
+   "date": "2027-10-09",
+   "name": "Dussehra",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "on_weekly_off": true
+  },
+  {
+   "date": "2027-10-15",
+   "name": "Maharishi Valmiki Jayanti",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "serial": "18"
+  },
+  {
+   "date": "2027-10-18",
+   "name": "Karva Chauth",
+   "kind": "restricted",
+   "weekday_printed": "Monday",
+   "serial": "9"
+  },
+  {
+   "date": "2027-10-29",
+   "name": "Diwali",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "serial": "19"
+  },
+  {
+   "date": "2027-10-30",
+   "name": "Vishvakarma Day",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "on_weekly_off": true
+  },
+  {
+   "date": "2027-10-30",
+   "name": "Goverdhan Puja",
+   "kind": "restricted",
+   "weekday_printed": "Saturday",
+   "serial": "10"
+  },
+  {
+   "date": "2027-11-01",
+   "name": "Haryana Day",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "serial": "20"
+  },
+  {
+   "date": "2027-11-04",
+   "name": "Chhath Puja",
+   "kind": "restricted",
+   "weekday_printed": "Thursday",
+   "serial": "11"
+  },
+  {
+   "date": "2027-11-14",
+   "name": "Sri Guru Nanak Dev Ji Gurpurab",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "on_weekly_off": true
+  },
+  {
+   "date": "2027-12-03",
+   "name": "Guru Teg Bahadur's Martyrdom Day",
+   "kind": "restricted",
+   "weekday_printed": "Friday",
+   "serial": "12"
+  },
+  {
+   "date": "2027-12-24",
+   "name": "Guru Brahmanand Jayanti",
+   "kind": "restricted",
+   "weekday_printed": "Friday",
+   "serial": "13"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Christmas Day",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "on_weekly_off": true
+  },
+  {
+   "date": "2027-12-26",
+   "name": "Shaheed Udham Singh's Jayanti",
+   "kind": "restricted",
+   "weekday_printed": "Sunday",
+   "serial": "14"
+  }
+ ]
+}

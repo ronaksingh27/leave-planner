@@ -1,0 +1,449 @@
+{
+ "slug": "central",
+ "name": "Central Government",
+ "year": 2027,
+ "as_of": "2026-12-23",
+ "authority": "Department of Personnel and Training, Government of India",
+ "notification": "O.M. F.No. 12/2/2023-JCA",
+ "notified_on": "2026-07-16",
+ "source": "https://dopt.gov.in/static/uploads/2026/08/2ffd159748162a48c025f7e6ca5807d5.pdf",
+ "source_host": "official",
+ "restricted_pick": 2,
+ "notes": [
+  "Annexure I applies to offices in Delhi / New Delhi. Central offices elsewhere keep 14 of these holidays (all except Holi, Ram Navami and Janmashtami) and a State-level committee picks 3 more from 12 options.",
+  "No substitute holiday is given when a festival falls on a weekly off."
+ ],
+ "outside_delhi": {
+  "compulsory": [
+   "Republic Day",
+   "Independence Day",
+   "Mahatma Gandhi's Birthday",
+   "Buddha Purnima",
+   "Christmas Day",
+   "Dussehra (Vijaya Dashmi)",
+   "Diwali (Deepavali)",
+   "Good Friday",
+   "Guru Nanak's Birthday",
+   "Idu'l Fitr",
+   "Idu'l Zuha",
+   "Mahavir Jayanti",
+   "Muharram",
+   "Prophet Mohammad's Birthday (Id-e-Milad)"
+  ],
+  "pick": 3,
+  "options": [
+   "An additional day for Dussehra",
+   "Holi",
+   "Janmashtami (Vaishnav)",
+   "Ram Navami",
+   "Maha Shivratri",
+   "Ganesh Chaturthi / Vinayak Chaturthi",
+   "Makar Sankranti",
+   "Rath Yatra",
+   "Onam",
+   "Pongal",
+   "Sri Panchami / Basant Panchami",
+   "Vishu / Vaisakhi / Vaisakhadi / Bahag Bihu / Mashadi / Ugadi / Chaitra Sukladi / Cheti Chand / Gudi Padava / 1st Navratra / Naoraz / Chhath Pooja / Karva Chauth"
+  ]
+ },
+ "holidays": [
+  {
+   "date": "2027-01-01",
+   "name": "New Year's Day",
+   "kind": "restricted",
+   "weekday_printed": "Friday",
+   "saka": "Pausha 11",
+   "serial": "1"
+  },
+  {
+   "date": "2027-01-14",
+   "name": "Makar Sankranti / Magha Bihu",
+   "kind": "restricted",
+   "weekday_printed": "Thursday",
+   "saka": "Pausha 24",
+   "serial": "2"
+  },
+  {
+   "date": "2027-01-15",
+   "name": "Pongal, Guru Gobind Singh's Birthday",
+   "kind": "restricted",
+   "weekday_printed": "Friday",
+   "saka": "Pausha 25",
+   "serial": "3"
+  },
+  {
+   "date": "2027-01-26",
+   "name": "Republic Day",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday",
+   "saka": "Magha 6",
+   "serial": "1"
+  },
+  {
+   "date": "2027-02-11",
+   "name": "Sri Panchami, Basant Panchami",
+   "kind": "restricted",
+   "weekday_printed": "Thursday",
+   "saka": "Magha 22",
+   "serial": "4"
+  },
+  {
+   "date": "2027-02-19",
+   "name": "Shiva Ji Jayanti",
+   "kind": "restricted",
+   "weekday_printed": "Friday",
+   "saka": "Magha 30",
+   "serial": "5"
+  },
+  {
+   "date": "2027-02-20",
+   "name": "Guru Ravi Das's Birthday",
+   "kind": "restricted",
+   "weekday_printed": "Saturday",
+   "saka": "Phalguna 1",
+   "serial": "6"
+  },
+  {
+   "date": "2027-03-02",
+   "name": "Swami Dayananda Saraswati's Birthday",
+   "kind": "restricted",
+   "weekday_printed": "Tuesday",
+   "saka": "Phalguna 11",
+   "serial": "7"
+  },
+  {
+   "date": "2027-03-05",
+   "name": "Jamat-Ul-Vida",
+   "kind": "restricted",
+   "weekday_printed": "Friday",
+   "saka": "Phalguna 14",
+   "serial": "8",
+   "may_shift": true
+  },
+  {
+   "date": "2027-03-06",
+   "name": "Maha Shivratri",
+   "kind": "restricted",
+   "weekday_printed": "Saturday",
+   "saka": "Phalguna 15",
+   "serial": "9"
+  },
+  {
+   "date": "2027-03-10",
+   "name": "Id-ul-Fitr",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "saka": "Phalguna 19",
+   "serial": "2",
+   "may_shift": true
+  },
+  {
+   "date": "2027-03-22",
+   "name": "Holika Dahan, Dolyatra",
+   "kind": "restricted",
+   "weekday_printed": "Monday",
+   "saka": "Chaitra 1",
+   "serial": "10"
+  },
+  {
+   "date": "2027-03-23",
+   "name": "Holi",
+   "kind": "gazetted",
+   "weekday_printed": "Tuesday",
+   "saka": "Chaitra 2",
+   "serial": "3"
+  },
+  {
+   "date": "2027-03-26",
+   "name": "Good Friday",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "saka": "Chaitra 5",
+   "serial": "4"
+  },
+  {
+   "date": "2027-03-28",
+   "name": "Easter Sunday",
+   "kind": "restricted",
+   "weekday_printed": "Sunday",
+   "saka": "Chaitra 7",
+   "serial": "11"
+  },
+  {
+   "date": "2027-04-07",
+   "name": "Chaitra Sukladi / Gudi Padava / Ugadi / Cheti Chand / 1st Navratra",
+   "kind": "restricted",
+   "weekday_printed": "Wednesday",
+   "saka": "Chaitra 17",
+   "serial": "12"
+  },
+  {
+   "date": "2027-04-14",
+   "name": "Vaisakhi / Vishu / Meshadi (Tamil New Year's Day)",
+   "kind": "restricted",
+   "weekday_printed": "Wednesday",
+   "saka": "Chaitra 24",
+   "serial": "13"
+  },
+  {
+   "date": "2027-04-15",
+   "name": "Ram Navami",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "saka": "Chaitra 25",
+   "serial": "5"
+  },
+  {
+   "date": "2027-04-15",
+   "name": "Vaisakhadi (Bengal) / Bahag Bihu (Assam)",
+   "kind": "restricted",
+   "weekday_printed": "Thursday",
+   "saka": "Chaitra 25",
+   "serial": "14"
+  },
+  {
+   "date": "2027-04-19",
+   "name": "Mahavir Jayanti",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "saka": "Chaitra 29",
+   "serial": "6"
+  },
+  {
+   "date": "2027-05-09",
+   "name": "Guru Rabindranath Tagore's Birthday",
+   "kind": "restricted",
+   "weekday_printed": "Sunday",
+   "saka": "Vaisakha 19",
+   "serial": "15"
+  },
+  {
+   "date": "2027-05-17",
+   "name": "Id-ul-Zuha (Bakrid)",
+   "kind": "gazetted",
+   "weekday_printed": "Monday",
+   "saka": "Vaisakha 27",
+   "serial": "7",
+   "may_shift": true
+  },
+  {
+   "date": "2027-05-20",
+   "name": "Budha Purnima",
+   "kind": "gazetted",
+   "weekday_printed": "Thursday",
+   "saka": "Vaisakha 30",
+   "serial": "8"
+  },
+  {
+   "date": "2027-06-16",
+   "name": "Muharram",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "saka": "Jyaishtha 26",
+   "serial": "9",
+   "may_shift": true
+  },
+  {
+   "date": "2027-07-05",
+   "name": "Rath Yatra",
+   "kind": "restricted",
+   "weekday_printed": "Monday",
+   "saka": "Ashadha 14",
+   "serial": "16"
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Independence Day",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "saka": "Sravana 24",
+   "serial": "10"
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Milad-un-Nabi or Id-e-Milad (Prophet Mohammad's Birthday)",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "saka": "Sravana 24",
+   "serial": "11",
+   "may_shift": true
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Parsi New Year's day / Navroz",
+   "kind": "restricted",
+   "weekday_printed": "Sunday",
+   "saka": "Sravana 24",
+   "serial": "17"
+  },
+  {
+   "date": "2027-08-17",
+   "name": "Raksha Bandhan",
+   "kind": "restricted",
+   "weekday_printed": "Tuesday",
+   "saka": "Sravana 26",
+   "serial": "18"
+  },
+  {
+   "date": "2027-08-25",
+   "name": "Janmashtami (Vaishnav)",
+   "kind": "gazetted",
+   "weekday_printed": "Wednesday",
+   "saka": "Bhadra 3",
+   "serial": "12"
+  },
+  {
+   "date": "2027-09-04",
+   "name": "Ganesh Chaturthi / Vinayak Chaturthi",
+   "kind": "restricted",
+   "weekday_printed": "Saturday",
+   "saka": "Bhadra 13",
+   "serial": "19"
+  },
+  {
+   "date": "2027-09-12",
+   "name": "Onam or Thiru Onam Day",
+   "kind": "restricted",
+   "weekday_printed": "Sunday",
+   "saka": "Bhadra 21",
+   "serial": "20"
+  },
+  {
+   "date": "2027-10-02",
+   "name": "Mahatma Gandhi's Birthday",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Asvina 10",
+   "serial": "13"
+  },
+  {
+   "date": "2027-10-06",
+   "name": "Dussehra (Saptami)",
+   "kind": "restricted",
+   "weekday_printed": "Wednesday",
+   "saka": "Asvina 14",
+   "serial": "21"
+  },
+  {
+   "date": "2027-10-07",
+   "name": "Dussehra (Mahashtami)",
+   "kind": "restricted",
+   "weekday_printed": "Thursday",
+   "saka": "Asvina 15",
+   "serial": "22"
+  },
+  {
+   "date": "2027-10-08",
+   "name": "Dussehra (Mahanavmi)",
+   "kind": "restricted",
+   "weekday_printed": "Friday",
+   "saka": "Asvina 16",
+   "serial": "23"
+  },
+  {
+   "date": "2027-10-09",
+   "name": "Dussehra (Vijaya Dashmi)",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Asvina 17",
+   "serial": "14"
+  },
+  {
+   "date": "2027-10-15",
+   "name": "Maharishi Valmiki's Birthday",
+   "kind": "restricted",
+   "weekday_printed": "Friday",
+   "saka": "Asvina 23",
+   "serial": "24"
+  },
+  {
+   "date": "2027-10-18",
+   "name": "Karaka Chaturthi (Karwa Chouth)",
+   "kind": "restricted",
+   "weekday_printed": "Monday",
+   "saka": "Asvina 26",
+   "serial": "25"
+  },
+  {
+   "date": "2027-10-28",
+   "name": "Naraka Chaturdasi",
+   "kind": "restricted",
+   "weekday_printed": "Thursday",
+   "saka": "Kartika 6",
+   "serial": "26"
+  },
+  {
+   "date": "2027-10-29",
+   "name": "Diwali (Deepavali)",
+   "kind": "gazetted",
+   "weekday_printed": "Friday",
+   "saka": "Kartika 7",
+   "serial": "15"
+  },
+  {
+   "date": "2027-10-30",
+   "name": "Govardhan Puja",
+   "kind": "restricted",
+   "weekday_printed": "Saturday",
+   "saka": "Kartika 8",
+   "serial": "27"
+  },
+  {
+   "date": "2027-10-31",
+   "name": "Bhai Duj",
+   "kind": "restricted",
+   "weekday_printed": "Sunday",
+   "saka": "Kartika 9",
+   "serial": "28"
+  },
+  {
+   "date": "2027-11-04",
+   "name": "Pratihar Shashthi or Surya Shashthi (Chhath Puja)",
+   "kind": "restricted",
+   "weekday_printed": "Thursday",
+   "saka": "Kartika 13",
+   "serial": "29"
+  },
+  {
+   "date": "2027-11-14",
+   "name": "Guru Nanak's Birthday",
+   "kind": "gazetted",
+   "weekday_printed": "Sunday",
+   "saka": "Kartika 23",
+   "serial": "16"
+  },
+  {
+   "date": "2027-11-24",
+   "name": "Guru Teg Bahadur's Martyrdom Day",
+   "kind": "restricted",
+   "weekday_printed": "Wednesday",
+   "saka": "Agrahayana 3",
+   "serial": "30"
+  },
+  {
+   "date": "2027-12-12",
+   "name": "Hazarat Ali's Birthday",
+   "kind": "restricted",
+   "weekday_printed": "Sunday",
+   "saka": "Agrahayana 21",
+   "serial": "31",
+   "may_shift": true
+  },
+  {
+   "date": "2027-12-24",
+   "name": "Christmas Eve",
+   "kind": "restricted",
+   "weekday_printed": "Friday",
+   "saka": "Pausha 3",
+   "serial": "32"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Christmas Day",
+   "kind": "gazetted",
+   "weekday_printed": "Saturday",
+   "saka": "Pausha 4",
+   "serial": "17"
+  }
+ ]
+}
