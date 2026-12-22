@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /stats/
+Disallow: /c/
+Sitemap: https://leave-planner.duckdns.org/sitemap.xml
