@@ -12,7 +12,7 @@
 | Date module | Every day from 1970 to 2100 in UTC, Asia/Kolkata and America/Los_Angeles |
 | Company list reader | 70+ messy lists, plus ICS |
 | Calendar file | Parsed with ical.js for three lists, dates and UIDs checked |
-| Browser tests | 38 pass (Chromium, phone and desktop). Includes privacy, offline, keyboard and axe accessibility in light and dark |
+| Browser tests | 100 pass on GitHub: Chromium, Firefox and WebKit (Safari's engine), phone and desktop. 14 are skipped where an engine can't run them (offline and speed tests are Chromium only, WebKit's Tab key, reading the clipboard). Includes privacy, offline, keyboard and axe accessibility in light and dark |
 | Screenshots | 36 baselines: 9 page types, light and dark, 360 and 1280 px |
 | Site checks | 42 pages: unique titles, descriptions and canonicals, links, HTML, JSON-LD, sitemaps, and every number recomputed |
 | Sizes, gzipped | Planner JS 19.9 KB (limit 20), home HTML 11.4 KB (limit 14), home total 31 KB (limit 100) |
@@ -21,9 +21,9 @@
 | Server setup | `setup-nginx.sh` run on a real nginx 1.24 with a stand-in for certbot: first run, second run, and a broken config being undone, with a neighbouring site unchanged |
 
 ## Not checked
-- **Firefox and Safari (WebKit).** They couldn't be installed where this was built. The GitHub workflow runs all three.
+- **Safari on a real iPhone.** WebKit on Linux passes, which is close but not the same.
 - **The live VM and the real certificate.** `deploy/go.sh` was dry-run with stand-ins for SSH and DNS.
-- **The GitHub workflows themselves**, including the weekly link check.
+- Screenshot comparison doesn't run on GitHub, because its fonts differ from the baselines.
 - **The panchang engine.** Festival dates were not compared with it; it wasn't available here. The Saka check covers the date arithmetic, not the tithi.
 - Kerala, Karnataka, Telangana, Haryana, Gujarat and Delhi were not in the fresh-eyes re-read.
 
