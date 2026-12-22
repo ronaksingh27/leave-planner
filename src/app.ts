@@ -8,9 +8,9 @@ import { parseList } from "./parse.ts";
 
 type G = Goal | "value" | "mine";
 /** Everything the planner remembers. Days are day numbers. Lives in this browser, or in a link the user chooses to share. */
-interface State { l: string; w: number; n: number; p: number; m: number; s: number; f: number; o: number; g: G; b: number[]; x: number[]; a: [number, string][]; r: number[]; k: number[]; z: number[]; c: [number, string][] }
+interface State { l: string; w: number; n: number; p: number; m: number; s: number; f: number; o: number; g: G; b: number[]; x: number[]; a: [number, string][]; r: number[]; k: number[]; q: number[]; z: number[]; c: [number, string][] }
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
-const fresh = (): State => ({ l: "central", w: WEEKS.sat, n: DEFAULTS.leaves, p: 0, m: 3, s: 0, f: 0, o: 0, g: "most", b: [], x: [], a: [], r: [], k: [], z: [], c: [] });
+const fresh = (): State => ({ l: "central", w: WEEKS.sat, n: DEFAULTS.leaves, p: 0, m: 3, s: 0, f: 0, o: 0, g: "most", b: [], x: [], a: [], r: [], k: [], q: [], z: [], c: [] });
 const lists = new Map(LISTS.map(([s, n, p, h]) => [s as string, { n: n as string, p: p as number, h: (h as any[]).map(([d, n, k, m, l]) => ({ d, n, k, m, l } as Hol)) }]));
 const GOALS: G[] = ["most", "big", "spread", "value", "mine"];
 
@@ -20,7 +20,7 @@ function tidy(v: any): State {
   const int = (x: any, a: number, b: number, d: number) => (Number.isInteger(x) && x >= a && x <= b ? x : d);
   const ds = (x: any) => (Array.isArray(x) ? [...new Set(x.filter(d => Number.isInteger(d) && d >= 0 && d < N))].slice(0, N) as number[] : []);
   const hs = (x: any) => (Array.isArray(x) ? x.filter(h => Array.isArray(h) && Number.isInteger(h[0]) && h[0] >= 0 && h[0] < N).slice(0, N).map(h => [h[0], String(h[1] ?? "Holiday").slice(0, 80)] as [number, string]) : []);
-  s.c = hs(v.c); s.a = hs(v.a); s.b = ds(v.b); s.x = ds(v.x); s.r = ds(v.r); s.k = ds(v.k); s.z = ds(v.z);
+  s.c = hs(v.c); s.a = hs(v.a); s.b = ds(v.b); s.x = ds(v.x); s.r = ds(v.r); s.k = ds(v.k); s.q = ds(v.q); s.z = ds(v.z);
   s.l = lists.has(v.l) || (v.l === "company" && s.c.length) ? v.l : "central"; s.w = int(v.w, 0, 255, s.w); if ((s.w & 127) === 127) s.w = WEEKS.sat;
   s.n = int(v.n, 0, 60, s.n); s.p = int(v.p, 0, 5, 0); s.m = int(v.m, 2, 9, 3); s.s = int(v.s, 0, 1, 0); s.f = int(v.f, 0, 1, 0); s.o = int(v.o, 0, 4095, 0); s.g = GOALS.includes(v.g) ? v.g : "most";
   return s;
@@ -37,13 +37,13 @@ function solve(s: State, g: G, hs = holidays(s)): [Input, Plan] {
   const own = g === "mine" || g === "value", block = [...s.x];
   if (g === "mine") block.push(...s.z);
   for (let d = 0; d < N; d++) if (d < now || (g === "value" && !s.k.includes(d))) block.push(d);
-  const x = toInput(hs, { week: s.w, leaves: s.n, picks: Math.min(s.p, lists.get(s.l)?.p ?? 0), min: s.m, safe: !!s.s, plain: !!s.f, months: s.o, booked: s.b, block, must: own ? s.k : [], add: [] }, own ? "most" : g as Goal);
+  const x = toInput(hs, { week: s.w, leaves: s.n, picks: Math.min(s.p, lists.get(s.l)?.p ?? 0), min: s.m, safe: !!s.s, plain: !!s.f, months: s.o, booked: s.b, block, must: own ? s.k : [], pick: g === "mine" ? s.q : [], add: [] }, own ? "most" : g as Goal);
   return [x, optimise(x)];
 }
 const longest = (p: Plan) => p.breaks.reduce((a, b) => (b.days > a.days ? b : a), p.breaks[0]);
 function compare(g: G, p: Plan, most: Plan) {
   if (g === "value") return S.k.length ? "Your own picks from the list below. Add or drop any of them." : "Nothing picked yet. The list below ranks every way to join a holiday to other days off, best value first. Add the ones you like.";
-  if (g === "mine") return S.k.length + S.z.length ? "Breaks you kept stay, breaks you removed are out, and the rest is worked out again around them." : "Press Keep or Remove on any break, and the rest is worked out again around your choice.";
+  if (g === "mine") return S.k.length + S.q.length + S.z.length ? "Breaks you kept stay, breaks you removed are out, and the rest is worked out again around them." : "Press Keep or Remove on any break, and the rest is worked out again around your choice.";
   if (g === "most") return "The most days off possible with this many leaves.";
   const diff = most.days - p.days, than = diff ? `${plural(diff, "day")} fewer than Most days off` : "As many days as Most days off", L = longest(p);
   if (g === "big") return p.goalMet ? `${than}, with one long break: ${plural(L.days, "day")}, ${range(L.from, L.to)}.` : "No 7-day break fits in this many leaves. Add a few leaves to get one.";
@@ -51,26 +51,33 @@ function compare(g: G, p: Plan, most: Plan) {
   return q.length ? `${than}. No break fits in ${q.join(" or ")}: no holiday there falls on a workday.` : `${than}, with a break in every quarter.`;
 }
 
+const queue: (() => void)[] = []; let run = 0;
+function later(f: () => void) { if (queue.push(f) === 1) setTimeout(step); }
+function step() { queue[0](); queue.shift(); if (queue.length) setTimeout(step); }
+const label = (d: number) => $("d" + d).setAttribute("aria-label", dayLabel(d, cls[d], hols));
 function render(first = false) {
   hols = holidays(S); [input, plan] = solve(S, S.g, hols);
   const next = dayClasses(input, plan, hols, { booked: new Set(S.b), block: new Set(S.x) });
-  for (let d = 0; d < YEAR_DAYS; d++) if (first || next[d] !== cls[d]) { const e = $("d" + d); e.className = next[d]; e.setAttribute("aria-label", dayLabel(d, next[d], hols)); }
-  cls = next;
+  if (first) { cls = next; for (let d = 0; d < YEAR_DAYS; d++) { const e = $("d" + d); if (e.className !== next[d]) e.className = next[d]; } for (let m = 0; m < 12; m++) later(() => { for (let d = m * 31; d < Math.min(YEAR_DAYS, m * 31 + 31); d++) label(d); }); }
+  else for (let d = 0; d < YEAR_DAYS; d++) if (next[d] !== cls[d]) { cls[d] = next[d]; $("d" + d).className = next[d]; label(d); }
   $("ans").innerHTML = answer(plan);
   $("rib").innerHTML = ribbon(plan, input);
   const nb = plan.breaks.find(b => b.to >= now), away = nb ? nb.from - now : 0;
-  $("nx").textContent = nb ? `${away > 0 ? `Your next break is in ${plural(away, "day")}` : "You’re on a break now"}: ${range(nb.from, nb.to)}, ${plural(nb.days, "day")} off.` : "No breaks left in this plan.";
-  $("over").textContent = plan.over ? `You’ve marked ${plural(plan.leaveUsed, "leave")}, which is more than your ${S.n}. The plan keeps them all.` : S.s ? "Playing it safe: holidays that depend on the moon are treated as workdays, so every break holds even if they move." : "";
-  if (S.g === "value") {
+  $("nx").textContent = nb ? `${away > 0 ? `Your next break is in ${plural(away, "day")}` : "You’re on a break now"}: ${range(nb.from, nb.to)}, ${plural(nb.days, "day")} off.` : plan.breaks.length ? "No breaks left in this plan." : "No break fits yet. Add leaves, or lower the shortest break under More options.";
+  $("over").textContent = plan.over ? `You’ve marked ${plural(plan.leaveUsed, "leave")}, which is more than your ${S.n}. The plan keeps them all.` : S.s ? "Playing it safe: holidays that depend on the moon are treated as workdays, so every break holds even if they move." : S.l === "west-bengal" ? "This list includes days that only state government offices get, such as 5 and 11 October. If yours doesn’t, choose Holiday below and tap them off." : "";
+  const draw = () => { if (S.g === "value") {
     best = bridges({ ...toInput(hols, { week: S.w, leaves: 0, picks: 0, min: S.m, safe: !!S.s, plain: !!S.f, months: S.o, block: [...S.x, ...Array.from({ length: Math.max(0, now) }, (_, i) => i)] }) }).slice(0, 30);
     $("bl").innerHTML = best.map(b => bridgeItem(b, hols, true, b.leave.every(d => S.k.includes(d)))).join(""); $("bt").textContent = "Best value breaks";
   } else {
-    $("bl").innerHTML = plan.breaks.map(b => breakItem(b, hols, { ui: true, pinned: S.g === "mine" && [...b.leave, ...b.picks].some(d => S.k.includes(d)) })).join("") || "<li class=bk>No breaks yet. Add some leaves, or lower the shortest break under More options."; $("bt").textContent = "Your breaks";
-  }
-  form(); if (!shared) store.set("now", S);
-  setTimeout(() => { // the other plans' totals can wait until this one is on screen
-    const most = S.g === "most" ? plan : solve(S, "most", hols)[1];
-    for (const g of GOALS) { const p = g === S.g ? plan : g === "most" ? most : solve(S, g, hols)[1]; $("t-" + g).textContent = g === "value" && !S.k.length ? "pick by hand" : `${plural(p.days, "day")}, ${plural(p.breaks.length, "break")}`; if (g === S.g) $("cmp").textContent = compare(g, p, most); }
+    $("bl").innerHTML = plan.breaks.map(b => breakItem(b, hols, { ui: true, pinned: S.g === "mine" && [...b.leave, ...b.picks].some(d => S.k.includes(d) || S.q.includes(d)) })).join("") || "<li class=bk>No breaks yet. Add some leaves, or lower the shortest break under More options."; $("bt").textContent = "Your breaks";
+  } };
+  if (first) { later(draw); later(form); } else { draw(); form(); }
+  if (!shared) store.set("now", S);
+  // The other plans' totals can wait until this one is on screen. Each is its own short task; a newer change cancels them.
+  const id = ++run, st = S, hs = hols; let most: Plan;
+  for (const g of GOALS) later(() => {
+    if (id !== run) return; const p = g === st.g ? plan : solve(st, g, hs)[1]; if (g === "most") most = p;
+    $("t-" + g).textContent = g === "value" && !st.k.length ? "pick by hand" : `${plural(p.days, "day")}, ${plural(p.breaks.length, "break")}`; if (g === st.g) $("cmp").textContent = compare(g, p, most);
   });
 }
 function form() {
@@ -80,7 +87,7 @@ function form() {
   $("cw").hidden = !!wk; for (let i = 0; i < 7; i++) c("w" + i, S.w >> i & 1); for (let i = 0; i < 12; i++) c("o" + i, !S.o || S.o >> i & 1);
   $("rhl").hidden = !max; const p = f.elements.namedItem("p") as HTMLSelectElement; if (p.length !== max + 1) p.innerHTML = Array.from({ length: max + 1 }, (_, i) => `<option>${i}`).join(""); v("p", Math.min(S.p, max));
   ($("g-" + S.g) as HTMLInputElement).checked = true;
-  $("co-edit").hidden = S.l !== "company"; $("undo").hidden = !(S.b.length + S.x.length + S.a.length + S.r.length + S.k.length + S.z.length);
+  $("co-edit").hidden = S.l !== "company"; $("undo").hidden = !(S.b.length + S.x.length + S.a.length + S.r.length + S.k.length + S.q.length + S.z.length);
 }
 function set(p: Partial<State>, say = "") {
   S = { ...S, ...p }; if (!counted) { counted = true; count("plan"); }
@@ -96,7 +103,7 @@ function mark(d: number) {
   }
   if (!free) return void ($("live").textContent = `${D} is already a day off, so it needs no leave.`);
   if (mode === "b") return set({ b: flip(S.b, d), x: S.x.filter(x => x !== d), z: S.z.filter(x => x !== d) }, S.b.includes(d) ? `${D} cleared` : `${D} marked as leave`);
-  set({ x: flip(S.x, d), b: S.b.filter(x => x !== d), k: S.k.filter(x => x !== d) }, S.x.includes(d) ? `${D} cleared` : `No leave on ${D}`);
+  set({ x: flip(S.x, d), b: S.b.filter(x => x !== d), k: S.k.filter(x => x !== d), q: S.q.filter(x => x !== d) }, S.x.includes(d) ? `${D} cleared` : `No leave on ${D}`);
 }
 
 // ---- calendar: roving focus over one long grid ----
@@ -139,25 +146,25 @@ function drawPlans() { const p = plans(); $("sv").textContent = p.length ? `Save
 function start() {
   const h = location.hash; let v = store.get("now"); const back = !!v;
   if (h.startsWith("#p=")) { const p = dec(h.slice(3)); if (p) { v = p; shared = true; } }
-  S = tidy(v); if (h.startsWith("#s=") && lists.has(h.slice(3))) { S.l = h.slice(3); S.r = []; S.k = []; S.z = []; }
+  S = tidy(v); if (h.startsWith("#s=") && lists.has(h.slice(3))) { S.l = h.slice(3); S.r = []; S.k = []; S.q = []; S.z = []; }
   $("sh").hidden = !shared;
   // Tell returning visitors when an official date moved since they last looked.
   const list = lists.get(S.l), was = store.get("seen") ?? {}, sig = list && Object.fromEntries(list.h.filter(x => !x.k).map(x => [x.n, x.d]));
   if (sig) { const o = was[S.l]; if (o && back) { const ch = Object.keys(sig).filter(n => o[n] !== sig[n]); if (ch.length) $("chg").textContent = `${plural(ch.length, "holiday")} in your plan changed: ${ch.slice(0, 3).map(n => `${n} is ${n in o ? `now ${short(sig[n])} (was ${short(o[n])})` : `new, on ${short(sig[n])}`}`).join("; ")}.`; } if (!shared) store.set("seen", { ...was, [S.l]: sig }); }
-  render(true); drawPlans(); $("d" + focus).tabIndex = 0; document.body.classList.add("live"); if (focus > 30) toMonth(ymd(focus)[1]); nav(); count("visit");
+  render(true); later(drawPlans); $("d" + focus).tabIndex = 0; later(() => { document.body.classList.add("live"); if (focus > 30) toMonth(ymd(focus)[1]); nav(); }); count("visit");
 }
 function nav() { const m = seenMonth(); $("mn").textContent = MONTHS[m - 1] ?? ""; $<HTMLButtonElement>("mp").disabled = m < 2; $<HTMLButtonElement>("mx").disabled = m > 11; }
 
 $("f").addEventListener("submit", e => e.preventDefault());
 $("f").addEventListener("change", e => {
   const t = e.target as HTMLInputElement, n = t.name, v = +t.value;
-  if (n === "list") { if (t.value === "company" && !S.c.length) { form(); return company(); } set({ l: t.value, r: [], k: [], z: [], g: S.g === "mine" || S.g === "value" ? "most" : S.g }); if (t.value === "company") company(); }
+  if (n === "list") { if (t.value === "company" && !S.c.length) { form(); return company(); } $("chg").textContent = S.k.length + S.q.length + S.z.length ? "New list, so the breaks you kept or removed were cleared." : ""; set({ l: t.value, r: [], k: [], q: [], z: [], g: S.g === "mine" || S.g === "value" ? "most" : S.g }); if (t.value === "company") company(); }
   else if (n === "week") set({ w: v || (S.w | 0) }), v || ($("cw").hidden = false);
   else if (/^w\d/.test(n)) { const w = (S.w & 127) ^ (1 << +n[1]); if (w === 127) { t.checked = false; $("live").textContent = "Keep at least one workday."; } else { set({ w }); $("cw").hidden = false; ($("f") as any).week.value = 0; } }
   else if (n === "n") set({ n: Math.max(0, Math.min(60, Math.floor(v) || 0)) });
   else if (n === "p") set({ p: v }); else if (n === "min") set({ m: v });
   else if (n === "safe") set({ s: +t.checked }); else if (n === "plain") set({ f: +t.checked });
-  else if (/^o\d/.test(n)) { const o = (S.o || 4095) ^ (1 << +n.slice(1)); set({ o: o === 4095 ? 0 : o || 0 }); }
+  else if (/^o\d/.test(n)) { const o = (S.o || 4095) ^ (1 << +n.slice(1)); if (!o) { t.checked = true; $("live").textContent = $("mo1").textContent = "Keep at least one month."; } else { $("mo1").textContent = ""; set({ o: o === 4095 ? 0 : o }); } }
   else if (n === "g") set({ g: t.value as G });
 });
 document.addEventListener("click", e => {
@@ -165,8 +172,8 @@ document.addEventListener("click", e => {
   if (t.tagName === "TD") { $("d" + focus).tabIndex = -1; focus = +t.id.slice(1); t.tabIndex = 0; return mark(focus); }
   const at = (d: string) => plan.breaks.find(b => b.from === +d)!, refocus = (sel: string) => (document.querySelector<HTMLElement>(sel) ?? $("bt")).focus();
   if (q.step) set({ n: Math.max(0, Math.min(60, S.n + +q.step)) });
-  else if (q.keep) { const b = at(q.keep), on = S.g === "mine", d = [...b.leave, ...b.picks], has = on && d.some(x => S.k.includes(x)), k = on ? S.k : []; set({ g: "mine", z: on ? S.z : [], k: has ? k.filter(x => !d.includes(x)) : [...k, ...d] }, has ? "No longer kept" : "Kept"); refocus(`[data-keep="${q.keep}"]`); }
-  else if (q.cut) { const b = at(q.cut), on = S.g === "mine", d = [...b.leave, ...b.picks]; set({ g: "mine", k: on ? S.k.filter(x => !d.includes(x)) : [], z: [...(on ? S.z : []), ...d], b: S.b.filter(x => !d.includes(x)) }, "Removed"); $("bt").focus(); }
+  else if (q.keep) { const b = at(q.keep), on = S.g === "mine", d = [...b.leave, ...b.picks], has = on && d.some(x => S.k.includes(x) || S.q.includes(x)), k = on ? S.k : [], r = on ? S.q : []; set({ g: "mine", z: on ? S.z : [], k: has ? k.filter(x => !d.includes(x)) : [...k, ...b.leave], q: has ? r.filter(x => !d.includes(x)) : [...r, ...b.picks] }, has ? "No longer kept" : "Kept"); refocus(`[data-keep="${q.keep}"]`); }
+  else if (q.cut) { const b = at(q.cut), on = S.g === "mine", d = [...b.leave, ...b.picks]; set({ g: "mine", k: on ? S.k.filter(x => !d.includes(x)) : [], q: on ? S.q.filter(x => !d.includes(x)) : [], z: [...(on ? S.z : []), ...d], b: S.b.filter(x => !d.includes(x)) }, "Removed"); $("bt").focus(); }
   else if (q.add) { const d = q.add.split(",").map(Number), has = d.every(x => S.k.includes(x)); set({ k: has ? S.k.filter(x => !d.includes(x)) : [...new Set([...S.k, ...d])] }, has ? "Dropped" : "Added"); refocus(`[data-add="${q.add}"]`); }
   else if (q.open) { shared = false; $("sh").hidden = true; S = plans()[+q.open].s; set({}, "Plan opened"); scrollTo({ top: 0 }); }
   else if (q.dup || q.del) { const p = plans(), i = +(q.dup ?? q.del)!; q.dup ? p.splice(i + 1, 0, { n: `${p[i].n} (copy)`.slice(0, 60), s: p[i].s }) : p.splice(i, 1); store.set("plans", p); drawPlans(); $("sv").focus(); }
@@ -175,7 +182,7 @@ document.addEventListener("click", e => {
 });
 const act: Record<string, () => void> = {
   mp: () => toMonth(seenMonth() - 1), mx: () => toMonth(seenMonth() + 1), "co-edit": company, print: () => print(),
-  undo: () => set({ b: [], x: [], a: [], r: [], k: [], z: [] }, "Your changes are cleared"),
+  undo: () => set({ b: [], x: [], a: [], r: [], k: [], q: [], z: [] }, "Your changes are cleared"),
   ics: () => { save("leave-plan-2027.ics", "text/calendar", toIcs(plan, hols, new Date().toISOString().replace(/[-:]|\.\d+/g, ""), $<HTMLInputElement>("rem").checked, now)); count("export"); },
   csv: () => { save("leave-plan-2027.csv", "text/csv", toCsv(plan, hols)); count("export"); },
   save: () => { const p = plans(); p.push({ n: `${S.l === "company" ? "My company" : lists.get(S.l)!.n}, ${plural(S.n, "leave")}`, s: S }); store.set("plans", p); drawPlans(); ($("sv").parentElement as HTMLDetailsElement).open = true; $("live").textContent = "Plan saved in this browser"; $("sv").scrollIntoView({ block: "center" }); },
@@ -185,7 +192,7 @@ const act: Record<string, () => void> = {
   "sh-link": async () => { const u = `${location.origin}/#p=${enc(S)}`; count("share"); try { await navigator.clipboard.writeText(u); $("lk").textContent = "Link copied. Anyone who opens it sees this plan, including your dates."; } catch { $("lk").textContent = u; } },
   "sh-keep": () => { shared = false; $("sh").hidden = true; history.replaceState(null, "", "/"); set({}, "This is now your plan"); },
   "sh-back": () => { location.hash = ""; location.reload(); },
-  "co-use": () => { $<HTMLDialogElement>("co").close(); set({ l: "company", c: pv.filter(h => h.on).map(h => [h.d, h.n]), a: [], r: [], k: [], z: [], g: S.g === "mine" || S.g === "value" ? "most" : S.g }, "Using your company list"); },
+  "co-use": () => { $<HTMLDialogElement>("co").close(); set({ l: "company", c: pv.filter(h => h.on).map(h => [h.d, h.n]), a: [], r: [], k: [], q: [], z: [], g: S.g === "mine" || S.g === "value" ? "most" : S.g }, "Using your company list"); },
 };
 $("svl").addEventListener("change", e => { const t = e.target as HTMLInputElement, p = plans(); p[+t.dataset.name!].n = t.value.trim() || "Plan"; store.set("plans", p); });
 $("sd").addEventListener("change", e => card((e.target as HTMLInputElement).checked));
@@ -200,4 +207,5 @@ cal.addEventListener("keydown", e => {
 });
 cal.addEventListener("scroll", nav, { passive: true });
 start();
+addEventListener("hashchange", () => { if (/^#[ps]=/.test(location.hash)) location.reload(); });
 if ("serviceWorker" in navigator && location.protocol !== "file:") navigator.serviceWorker.register("/sw.js").catch(() => {});

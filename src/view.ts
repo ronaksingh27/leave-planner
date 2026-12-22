@@ -30,7 +30,7 @@ const holName = (h: Hol) => esc(h.n) + (h.l ? ` <span class="lo">${esc(h.l)}</sp
 export function breakItem(b: Break, hols: Hol[], o: { ui?: boolean; pinned?: boolean; trip?: string } = {}) {
   const hs = inBreak(b, hols), shift = hs.filter(h => h.m), r = range(b.from, b.to);
   const need = [b.leave.length ? `Take <b>${days(b.leave)}</b>` : "", b.picks.length ? `Use a restricted holiday on <b>${days(b.picks)}</b>` : ""].filter(Boolean).join(". ") || "No leave needed";
-  return `<li class="bk"><div class="bh"><strong>${r}</strong><span>${plural(b.days, "day")} off${b.leave.length ? ` for ${plural(b.leave.length, "leave")}` : ""}</span></div>${strip(b, hols)}<p>${need}.${hs.length ? ` <span class="hn">${hs.map(holName).join(", ")}</span>` : ""}</p>${shift.length ? `<p class="ms">May shift by a day: ${esc(shift[0].n)} depends on the moon.</p>` : ""}${o.ui ? `<div class="ba">${b.leave.length + b.picks.length ? `<button data-keep="${b.from}" aria-pressed="${!!o.pinned}">Keep<span class="vh"> ${r}</span></button><button data-cut="${b.from}">Remove<span class="vh"> ${r}</span></button>` : ""}<a href="${esc(gcal(b, hols))}" target="_blank" rel="noopener noreferrer">Google Calendar<span class="vh">: add ${r}</span></a></div>` : ""}${o.trip ?? ""}</li>`;
+  return `<li class="bk"><div class="bh"><strong>${r}</strong><span>${plural(b.days, "day")} off${b.leave.length ? ` for ${plural(b.leave.length, "leave")}` : ""}</span></div>${strip(b, hols)}<p>${need}.${hs.length ? ` <span class="hn">${[...new Set(hs.map(holName))].join(", ")}</span>` : ""}</p>${shift.length ? `<p class="ms">May shift by a day: ${esc(shift[0].n)} depends on the moon.</p>` : ""}${o.ui ? `<div class="ba">${b.leave.length + b.picks.length ? `<button data-keep="${b.from}" aria-pressed="${!!o.pinned}">Keep<span class="vh"> ${r}</span></button><button data-cut="${b.from}">Remove<span class="vh"> ${r}</span></button>` : ""}<a href="${esc(gcal(b, hols))}" target="_blank" rel="noopener noreferrer">Google Calendar<span class="vh">: add ${r}</span></a></div>` : ""}${o.trip ?? ""}</li>`;
 }
 export function bridgeItem(b: Bridge, hols: Hol[], ui = false, on = false) {
   const hs = inBreak(b, hols), r = range(b.from, b.to), rat = Math.round(b.ratio * 10) / 10;
@@ -49,7 +49,7 @@ export function dayClasses(x: Input, p: Plan, hols: Hol[], k: Marks): string[] {
 }
 export function dayLabel(d: number, cls: string, hols: Hol[]) {
   const has = (c: string) => ` ${cls} `.includes(` ${c} `), n = hols.filter(h => h.d === d && !h.k).map(h => h.n).join(", ");
-  return [long(d), has("r") ? "suggested restricted holiday" : has("k") ? "leave you are taking" : has("l") ? "suggested leave" : has("h") ? `holiday${n ? ": " + n : ""}` : has("w") ? "weekly off" : "workday", has("m") ? "may shift by a day" : "", has("x") ? "can’t take leave" : "", has("b") ? "part of a break" : ""].filter(Boolean).join(", ");
+  return [long(d), has("r") ? "suggested restricted holiday" : has("k") ? "leave you are taking" : has("l") ? "suggested leave" : has("h") ? `holiday${n ? ": " + n : ""}` : has("w") ? "weekly off" : has("m") ? `holiday not counted in safe mode${n ? ": " + n : ""}` : "workday", has("m") ? "may shift by a day" : "", has("x") ? "can’t take leave" : "", has("b") ? "part of a break" : ""].filter(Boolean).join(", ");
 }
 export function monthTable(m: number, cls: string[], grid = false) {
   const a = dayOf(YEAR, m, 1), len = monthLength(YEAR, m), pad = weekday(a); let s = "<tr>" + "<td></td>".repeat(pad);

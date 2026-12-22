@@ -21,7 +21,7 @@ export const pack = (hs: RawHoliday[]): Hol[] => hs.filter(h => h.kind === "gaze
   .map(h => ({ d: parseIso(h.date), n: h.name, k: h.kind === "restricted" ? 1 : 0, m: h.may_shift ? 1 : 0, ...(h.local ? { l: h.local } : {}) }));
 
 export interface Setup { week: number; leaves: number; picks: number; min: number; safe?: boolean; plain?: boolean; months?: number;
-  booked?: number[]; must?: number[]; block?: number[]; add?: number[]; drop?: number[] }
+  booked?: number[]; must?: number[]; pick?: number[]; block?: number[]; add?: number[]; drop?: number[] }
 /** Turns a holiday list and the user's settings into optimiser input. */
 export function toInput(hols: Hol[], s: Setup, goal: Input["goal"] = "most"): Input {
   const holiday = new Uint8Array(N), rh = new Uint8Array(N), noLeave = new Uint8Array(N), drop = new Set(s.drop);
@@ -34,7 +34,7 @@ export function toInput(hols: Hol[], s: Setup, goal: Input["goal"] = "most"): In
   for (const d of s.add ?? []) holiday[d] = 1;
   for (let d = 0; d < N; d++) if (d >= YEAR_DAYS || (s.months && !(s.months >> (ymd(d)[1] - 1) & 1))) noLeave[d] = 1;
   for (const d of s.block ?? []) noLeave[d] = 1;
-  return { n: N, weekly: weeklyOff(s.week), holiday, rh, noLeave, booked: flags(s.booked ?? []), must: flags(s.must ?? []), leaves: s.leaves, picks: s.picks, min: s.min, goal, quarter, plain: s.plain };
+  return { n: N, weekly: weeklyOff(s.week), holiday, rh, noLeave, booked: flags(s.booked ?? []), must: flags(s.must ?? []), pick: flags(s.pick ?? []), leaves: s.leaves, picks: s.picks, min: s.min, goal, quarter, plain: s.plain };
 }
 export const DEFAULTS: Setup = { week: WEEKS.sat, leaves: 10, picks: 0, min: 3 };
 export { dayOf };

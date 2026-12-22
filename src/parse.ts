@@ -10,12 +10,12 @@ const M = MON.join("|"), L = "(?![\\p{L}\\p{M}])", ORD = "(?:st|nd|rd|th)?", JOI
 const YR = `(?:[\\s,'’./-]*(20\\d\\d|(?<=['’./-])\\d\\d)(?!\\d))?`;
 const DATE = new RegExp([
   "(?<!\\d)(20\\d\\d)[-/.](\\d{1,2})[-/.](\\d{1,2})(?!\\d)",                                   // 1-3  2027-01-26
-  `(?<![\\d./-])(\\d{1,2})[-/.](\\d{1,2})(?:[-/.](20\\d\\d|\\d\\d))?(?![\\d/]|[.-]\\d|${ORD}[\\s.-]*(?:${M}))`,        // 4-6  26/1/27
+  `(?<![\\d./-])(\\d{1,2})[-/.](\\d{1,2})(?:[-/.](20\\d\\d|\\d\\d))?(?![\\d/]|[.-]\\d)(?!(?<=-\\d{1,2})${ORD}[\\s.-]*(?:${M}))`,        // 4-6  26/1/27
   `(?<!\\d)((?:\\d{1,2}${ORD}${JOIN})*)(\\d{1,2})${ORD}(?:\\s+of)?[\\s.-]*(${M})${L}${YR}`,       // 7-10 14–17 Jan 2027
   `(?<!\\p{L})(${M})${L}[\\s.-]*(\\d{1,2})${ORD}(?!\\d)(?:${JOIN}(\\d{1,2})${ORD}(?!\\d|\\s*(?:${M})${L}))?${YR}`, // 11-14 Jan 26, 2027
 ].join("|"), "giu");
 const DAYS: [RegExp, number][] = ["mon(?:day)?|सोमवार", "tue(?:s(?:day)?)?|मंगलवार|मंगळवार", "wed(?:nesday)?|बुधवार", "thu(?:rs?(?:day)?)?|गुरुवार|गुरूवार|बृहस्पतिवार", "fri(?:day)?|शुक्रवार", "sat(?:urday)?|शनिवार", "sun(?:day)?|रविवार"]
-  .map((s, i) => [new RegExp(`(?<![\\p{L}\\p{M}])(?:${s})(?![\\p{L}\\p{M}])\\.?`, "giu"), i]);
+  .map((s, i) => [new RegExp(`(?<![\\p{L}\\p{M}]|(?:good|easter|maundy|holy)\\s)(?:${s})(?![\\p{L}\\p{M}])\\.?`, "giu"), i]);
 const month = (s: string) => MON.findIndex(m => new RegExp(`^(?:${m})$`, "iu").test(s)) + 1;
 const HEAD = /^(s\.?\s?(no|n)\b|sr\b|sl\b|date|day|holiday|name|occasion|festival|list|company|note|total)/i;
 
@@ -28,9 +28,12 @@ export function parseList(text: string): Parsed {
   const notes: Note[] = [], found: Found[] = [];
   if (/BEGIN:VCALENDAR/i.test(text)) text = fromIcs(text);
   text = text.replace(/[०-९]/g, c => String(c.charCodeAt(0) - 0x966)).replace(/\u00a0/g, " ");
+  // A serial-number column ("1,26 Jan 2027,Republic Day") is dropped, so it isn't read as "1 and 26 Jan".
+  const NO = /^(\s*["']?)(\d{1,3})["']?\s*(?:[,|\t]|[-–—]\s)\s*(?=["']?(\d+))/, lines = text.split(/[\r\n;]+/), nums = lines.map(l => NO.exec(l)).filter(Boolean).map(m => [+m![2], +m![3]]);
+  const serial = nums.length > 1 ? nums.every((n, i) => !i || n[0] === nums[i - 1][0] + 1) : nums.length === 1 && nums[0][0] === 1 && nums[0][1] !== 2;
   const items: { a: number; b: number; y: number; order: 0 | 1 | 2; raw: string; ctx: string; name: string; list?: number[]; m?: number }[] = [];
-  for (const line of text.split(/[\r\n;]+/)) {
-    if (!line.trim()) continue;
+  for (let line of lines) {
+    if (!line.trim()) continue; if (serial) line = line.replace(NO, "$1");
     const ms = [...line.matchAll(DATE)];
     if (!ms.length) { const t = clean(line); if (t && !HEAD.test(t)) notes.push({ level: "skip", text: `No date found in “${t.slice(0, 60)}”.` }); continue; }
     const gap = (i: number) => line.slice(i ? ms[i - 1].index! + ms[i - 1][0].length : 0, i < ms.length ? ms[i].index : undefined);

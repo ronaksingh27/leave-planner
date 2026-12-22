@@ -32,6 +32,10 @@ const cases: [string, string[], number?, number?][] = [
   ["", [], 1], ["   \n\n", [], 1], ["asdf qwer", [], 1, 1], ["Diwali, Holi, Eid", [], 1, 1], ["🎉🎉🎉", [], 1, 1],
   ["Founders' day: 12th August", ["08-12 Founders' day"]], ["Sept 4 Ganesh Chaturthi", ["09-04 Ganesh Chaturthi"]], ["4 Sept. Ganesh Chaturthi", ["09-04 Ganesh Chaturthi"]],
   ["• 26 Jan – Republic Day\n• 2 Oct – Gandhi Jayanti", ["01-26 Republic Day", "10-02 Gandhi Jayanti"]], ["\"26 Jan 2027\",\"Republic Day, national\"", ["01-26 Republic Day, national"]],
+  ["S.No,Date,Holiday\n1,26 Jan 2027,Republic Day\n2,10 Mar 2027,Eid\n3,23 Mar 2027,Holi\n4,26 Mar 2027,Good Friday", ["01-26 Republic Day", "03-10 Eid", "03-23 Holi", "03-26 Good Friday"]],
+  ["1, 26-Jan-2027, Republic Day\n2, 23-Mar-2027, Holi", ["01-26 Republic Day", "03-23 Holi"]], ["1 - 26 Jan - Republic Day\n2 - 23 Mar - Holi", ["01-26 Republic Day", "03-23 Holi"]], ["1,26 Jan 2027,Republic Day", ["01-26 Republic Day"]],
+  ["14, 15 Jan Pongal\n29, 30 Oct Diwali", ["01-14 Pongal", "01-15 Pongal", "10-29 Diwali", "10-30 Diwali"]], ["01/05/2027 May Day", ["05-01 May Day"]], ["01/05 May Day", ["05-01 May Day"]], ["01-05-2027 May Day", ["05-01 May Day"]],
+  ["26 Mar Good Friday\n28 Mar Easter Sunday", ["03-26 Good Friday", "03-28 Easter Sunday"]], ["26-03-2027,Friday,Good Friday", ["03-26 Good Friday"]],
   ["Marathon 5 June", ["06-05 Marathon"]], ["26JAN2027 Republic Day", ["01-26 Republic Day"]], ["Maha Shivratri 6 March", ["03-06 Maha Shivratri"]],
 ];
 test("60+ messy lists", () => {

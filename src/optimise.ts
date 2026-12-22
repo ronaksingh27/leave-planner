@@ -11,6 +11,7 @@ export interface Input {
   noLeave?: ArrayLike<number>;  // 1 = no leave or restricted holiday may be placed here
   booked?: ArrayLike<number>;   // 1 = leave already booked here (costs leave if a workday)
   must?: ArrayLike<number>;     // 1 = must be off (leave or a restricted holiday)
+  pick?: ArrayLike<number>;     // 1 = a restricted holiday the user has settled on (kept while `picks` allows)
   leaves: number; picks: number; min: number; goal: Goal;
   plain?: boolean;           // count breaks made only of weekends and suggested leave
   quarter?: (d: number) => number; // quarter 0–3 of a day, or -1 for none (goal "spread")
@@ -38,10 +39,11 @@ export function optimise(x: Input): Plan {
   const { n, goal } = x, min = Math.max(1, x.min), z = new Uint8Array(n);
   const rh = x.rh ?? z, no = x.noLeave ?? z, booked = x.booked ?? z, must = x.must ?? z;
   // What each day allows: 1 = work, 2 = leave, 4 = restricted holiday, 8 = already off
-  const opt = new Uint8Array(n); let forced = 0;
+  const opt = new Uint8Array(n); let forced = 0, settled = 0;
   for (let d = 0; d < n; d++) {
     if (x.weekly[d] || x.holiday[d]) opt[d] = 8;
     else if (booked[d]) { opt[d] = 2; forced++; }
+    else if (x.pick?.[d] && rh[d] && settled < x.picks) { opt[d] = 4; settled++; }
     else if (must[d]) { opt[d] = 2 | (rh[d] && x.picks > 0 ? 4 : 0); forced++; }
     else opt[d] = no[d] ? 1 : 1 | 2 | (rh[d] ? 4 : 0);
   }

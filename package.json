@@ -1,17 +1,25 @@
 {
   "name": "leave-planner",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Which days to take off in 2027 for the most time off: an exact leave planner for India",
   "directories": {
     "test": "tests"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "npm run check",
+    "build": "node src/build.ts",
+    "og": "node src/build.ts && node scripts/og.ts && node src/build.ts",
+    "dev": "node src/build.ts && node scripts/serve.ts",
+    "data": "node scripts/check-data.ts && python3 scripts/check_transcription.py",
+    "unit": "TZ=UTC node --test 'tests/*.test.ts' && TZ=Asia/Kolkata node --test tests/dates.test.ts tests/parse.test.ts tests/exports.test.ts && TZ=America/Los_Angeles node --test tests/dates.test.ts tests/parse.test.ts tests/exports.test.ts",
+    "site": "node scripts/check-site.ts",
+    "e2e": "playwright test planner",
+    "shots": "SHOTS=1 playwright test visual",
+    "lighthouse": "node scripts/lighthouse.ts",
+    "sources": "node scripts/check-sources.ts",
+    "check": "tsc -p . && npm run data && npm run unit && npm run build && npm run site && npm run e2e && npm run lighthouse"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.66.1",

@@ -88,6 +88,7 @@ test("edge cases", () => {
   const six = optimise(toInput(h, { ...DEFAULTS, week: WEEKS.sun })); assert(six.leaveUsed <= 10);
   const ye = optimise(toInput([], { ...DEFAULTS, leaves: 5, must: [parseIso("2027-12-27"), parseIso("2027-12-28"), parseIso("2027-12-29"), parseIso("2027-12-30"), parseIso("2027-12-31")] }));
   assert.equal(range(ye.breaks[0].from, ye.breaks[0].to), "25 Dec – 2 Jan 2028"); assert.equal(ye.breaks[0].days, 9);
+  const kept = optimise(toInput(h, { ...DEFAULTS, picks: 2, pick: [0] })); assert(kept.picks.includes(0) && !kept.leave.includes(0)); assert.equal(kept.days, 47); assert(!optimise(toInput(h, { ...DEFAULTS, picks: 0, pick: [0] })).picks.length);
   assert.equal(optimise(toInput([], DEFAULTS)).days, 0); assert(optimise(toInput([], { ...DEFAULTS, plain: true })).days === 30);
   const o = optimise(toInput(h, { ...DEFAULTS, leaves: 1, booked: [3, 4, 5] })); assert(o.over); assert.equal(o.leaveUsed, 3);
   const safe = optimise(toInput(h, { ...DEFAULTS, safe: true })); for (const m of h.filter(q => q.m && !q.k)) assert(!safe.leave.includes(m.d));
